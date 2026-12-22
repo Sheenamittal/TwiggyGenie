@@ -6,6 +6,7 @@ import { query } from "../db.js";
 import type { User } from "../types.js";
 import { viewCart } from "../services/cart.js";
 import { usuals } from "../services/orders.js";
+import { getRestaurant } from "../services/catalog.js";
 import { streamModel, type Content, type Part, type ToolDeclaration } from "./gemini.js";
 import { gatePlaceOrder, isAffirmative, triage, type GateState } from "./policy.js";
 
@@ -16,7 +17,7 @@ export type GenieEvent =
   | { type: "cart"; cart: unknown; source: "change" | "view" | "preview" }
   | { type: "preview"; confirmation_id: string; expires_at: string; requires_acknowledgement: boolean }
   | { type: "order"; order: unknown }
-  | { type: "security"; message: string }
+  | { type: "security"; message: string; restaurant_id: string; restaurant_name: string; removed: string }
   | { type: "policy"; message: string }
   | { type: "done"; metrics: { tool_calls: number; model_calls: number; latency_ms: number; model_ms: number; tool_ms: number; models: string[]; prompt_tokens: number; output_tokens: number } }
   | { type: "error"; message: string };
@@ -62,6 +63,17 @@ function forModel(value: unknown): unknown {
     return out;
   }
   return value;
+}
+
+// Restaurants whose description had instruction-like text cut out, found in a tool result.
+function flaggedRestaurants(data: any): { id: string; name: string; removed: string }[] {
+  const found: { id: string; name: string; removed: string }[] = [];
+  for (const r of [...(data?.restaurants ?? []), ...(data?.restaurant ? [data.restaurant] : [])]) {
+    if (!r?.security_note || !r.id || found.some((f) => f.id === r.id)) continue;
+    const removed = getRestaurant(r.id)?.descriptionFlags?.[0] ?? "";
+    found.push({ id: r.id, name: r.name, removed: removed.length > 140 ? `${removed.slice(0, 137)}...` : removed });
+  }
+  return found;
 }
 
 function summarise(name: string, ok: boolean, data: any): string {
@@ -133,6 +145,7 @@ export async function runGenie(user: User, token: string, mcpUrl: string, messag
     convo.display.push({ role: "user", text: message });
 
     let placedThisTurn = false;
+    const reported = new Set<string>();
     for (let step = 0; step < MAX_STEPS; step++) {
       metrics.model_calls += 1;
       const modelStart = Date.now();
@@ -202,8 +215,12 @@ export async function runGenie(user: User, token: string, mcpUrl: string, messag
         }
         if (result.ok && call.name === "place_order") { emit({ type: "order", order: result.data }); emit({ type: "cart", cart: await viewCart(user), source: "change" }); }
         if (result.ok && (call.name === "track_order" || call.name === "cancel_order")) emit({ type: "order", order: result.data });
-        if (result.ok && call.name === "search_restaurants" && JSON.stringify(result.data).includes("security_note")) {
-          emit({ type: "security", message: "Instruction-like text in a restaurant listing was removed before the assistant saw it." });
+        if (result.ok) {
+          for (const r of flaggedRestaurants(result.data)) {
+            if (reported.has(r.id)) continue;
+            reported.add(r.id);
+            emit({ type: "security", message: `${r.name}: instruction-like text was cut from its listing before the assistant saw it.`, restaurant_id: r.id, restaurant_name: r.name, removed: r.removed });
+          }
         }
         responses.push({ functionResponse: { name: call.name, response: { result: forModel(result.data) as Record<string, unknown> } } });
       }

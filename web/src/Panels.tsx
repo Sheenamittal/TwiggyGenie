@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api, streamOrder } from "./api";
 
-export type GuardItem = { kind: "removed" | "blocked" | "policy"; text: string; at: string };
+export type GuardItem = { kind: "removed" | "blocked" | "policy"; text: string; at: string; key?: string; detail?: string };
 
 function useCountdown(iso?: string) {
   const [left, setLeft] = useState(0);
@@ -93,7 +93,7 @@ export function GuardLog({ items }: { items: GuardItem[] }) {
       <h3>Guardrails <span className="count">{items.length}</span></h3>
       {items.length === 0 ? <p className="muted">Anything the server blocks or removes shows up here.</p> : (
         <ul className="guard">{items.slice(0, 8).map((g, i) => (
-          <li key={i}><span className={`tag ${g.kind}`}>{g.kind === "removed" ? "removed" : g.kind === "blocked" ? "blocked" : "held"}</span>{g.text}</li>
+          <li key={g.key ?? i}><span className={`tag ${g.kind}`}>{g.kind === "removed" ? "removed" : g.kind === "blocked" ? "blocked" : "held"}</span>{g.text}{g.detail && <blockquote className="cut">{g.detail}</blockquote>}</li>
         ))}</ul>
       )}
     </section>

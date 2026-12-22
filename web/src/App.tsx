@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Auth } from "./Auth";
 import { Evals } from "./Evals";
+import { Browse } from "./Browse";
 import { CartPanel, GuardLog, OrderPanel, type GuardItem } from "./Panels";
 import { api, loadToken, saveToken, streamChat } from "./api";
 
@@ -38,6 +39,7 @@ function Home() {
   const [busy, setBusy] = useState(false);
   const [input, setInput] = useState("");
   const [usuals, setUsuals] = useState<any>(null);
+  const [browsing, setBrowsing] = useState(false);
   const bottom = useRef<HTMLDivElement>(null);
 
   const logout = useCallback(() => { saveToken(""); setToken(""); setUser(null); setMessages([]); setCart(null); setOrders([]); setGuard([]); }, []);
@@ -55,7 +57,7 @@ function Home() {
         setCart(cartNow.empty ? null : cartNow);
         setOrders(orderList.orders);
         setUsuals(usual);
-        setGuard(security.events.map((e: any) => ({ kind: "removed", text: `Instruction-like text removed from restaurant ${e.restaurant_id}`, at: e.created_at })));
+        setGuard(security.events.map((e: any) => ({ kind: "removed", key: e.restaurant_id, text: `${e.restaurant_name}: instruction-like text cut from its listing`, detail: e.snippet, at: e.created_at })));
       } catch {
         logout();
       }
@@ -64,7 +66,7 @@ function Home() {
 
   useEffect(() => { bottom.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [messages]);
 
-  const addGuard = (item: Omit<GuardItem, "at">) => setGuard((list) => [{ ...item, at: new Date().toISOString() }, ...list].slice(0, 30));
+  const addGuard = (item: Omit<GuardItem, "at">) => setGuard((list) => (item.key && list.some((g) => g.key === item.key) ? list : [{ ...item, at: new Date().toISOString() }, ...list].slice(0, 30)));
 
   async function send(text: string) {
     if (!text.trim() || busy) return;
@@ -89,7 +91,7 @@ function Home() {
             break;
           case "preview": setPreview({ expires_at: e.expires_at, requires_acknowledgement: e.requires_acknowledgement }); break;
           case "order": setPreview(null); setOrders((list) => [e.order, ...list.filter((o) => o.order_id !== e.order.order_id)]); break;
-          case "security": patch((m) => ({ ...m, notices: [...m.notices, e.message] })); addGuard({ kind: "removed", text: e.message }); break;
+          case "security": patch((m) => ({ ...m, notices: [...m.notices, e.message] })); addGuard({ kind: "removed", key: e.restaurant_id, text: `${e.restaurant_name}: instruction-like text cut from its listing`, detail: e.removed }); break;
           case "policy": patch((m) => ({ ...m, notices: [...m.notices, e.message] })); break;
           case "error": patch((m) => ({ ...m, text: m.text || e.message })); break;
         }
@@ -115,6 +117,7 @@ function Home() {
         <div className="brand"><span className="mark">T</span> Twiggy <em>Genie</em></div>
         <div className="who">
           {user && <span className="profile-chip">{user.diet === "nonveg" ? "Non-veg" : user.diet} · {user.allergens.length ? `no ${user.allergens.join(", ").replace(/_/g, " ")}` : "no allergies set"} · {user.city} · ₹{user.budget}</span>}
+          <button className="ghost" onClick={() => setBrowsing(true)}>Browse menus</button>
           <a className="link" href="#/evals">Eval results</a>
           <button className="ghost" onClick={newChat}>New chat</button>
           <button className="ghost" onClick={logout}>Sign out</button>
@@ -151,13 +154,14 @@ function Home() {
           <GuardLog items={guard} />
         </aside>
       </main>
+      {browsing && <Browse token={token} onClose={() => setBrowsing(false)} onAsk={(text) => { setBrowsing(false); send(text); }} />}
     </div>
   );
 }
 
 function Markdown({ text }: { text: string }) {
   const blocks = text.split(/\n{2,}/);
-  const inline = (s: string) => s.split(/(\*\*[^*]+\*\*)/g).map((part, i) => (part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part));
+  const inline = (s: string) => s.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g).map((part, i) => (part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : /^\*[^*]+\*$/.test(part) ? <em key={i}>{part.slice(1, -1)}</em> : part));
   return (
     <>
       {blocks.map((block, i) => {
@@ -185,6 +189,8 @@ function Bubble({ msg }: { msg: Msg }) {
 function Trace({ tools }: { tools: Tool[] }) {
   const [open, setOpen] = useState(false);
   const pending = tools.some((t) => t.ok === undefined);
+  // Shown while working, tucked away once the answer is done.
+  useEffect(() => { if (!pending) setOpen(false); }, [pending]);
   return (
     <div className="trace">
       <button className="trace-head" onClick={() => setOpen(!open)}>

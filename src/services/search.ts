@@ -154,6 +154,15 @@ export function searchRestaurants(user: User, args: SearchArgs) {
   };
 }
 
+// Every restaurant in the user's city, open ones first. Used by the web app's Browse view.
+export function listRestaurants(user: User) {
+  const list = allRestaurants()
+    .filter((r) => r.city === user.city)
+    .map((r) => restaurantView(user, r))
+    .sort((a, b) => Number(b.is_open) - Number(a.is_open) || b.rating - a.rating);
+  return { city: user.city, restaurants: list };
+}
+
 export function getMenu(user: User, restaurantId: string, options: { veg_only?: boolean; avoid_allergens?: string[]; hide_blocked?: boolean } = {}) {
   const restaurant = getRestaurant(restaurantId.toUpperCase());
   if (!restaurant) throw new AppError("RESTAURANT_NOT_FOUND", `no restaurant with id ${restaurantId}`, { status: 404 });

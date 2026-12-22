@@ -7,7 +7,8 @@ import type { User } from "./types.js";
 import { bearerFrom, createEvalUser, login, signup, updateProfile, userFromToken } from "./services/auth.js";
 import { addToCart, viewCart } from "./services/cart.js";
 import { cancelOrder, listOrders, placeOrder, previewOrder, trackOrder, usuals } from "./services/orders.js";
-import { getMenu, searchRestaurants } from "./services/search.js";
+import { getRestaurant } from "./services/catalog.js";
+import { getMenu, listRestaurants, searchRestaurants } from "./services/search.js";
 import { getHistory, resetConversation, runGenie } from "./agent/genie.js";
 
 declare module "express-serve-static-core" {
@@ -81,6 +82,7 @@ const searchSchema = z.object({
   min_spice: z.number().optional(), max_spice: z.number().optional(), avoid_allergens: z.array(z.string()).optional(),
   include_closed: z.boolean().optional(), sort_by: z.enum(["relevance", "rating", "eta", "price"]).optional(), limit: z.number().optional(),
 });
+apiRouter.get("/restaurants", auth, (req, res) => void res.json(listRestaurants(req.user!)));
 apiRouter.post("/restaurants/search", auth, (req, res) => void res.json(searchRestaurants(req.user!, parse(searchSchema, req.body ?? {}))));
 apiRouter.get("/restaurants/:id/menu", auth, (req, res) => void res.json(getMenu(req.user!, String(req.params.id), { veg_only: req.query.veg_only === "true", hide_blocked: req.query.hide_blocked === "true" })));
 
@@ -106,7 +108,7 @@ apiRouter.post("/orders/:id/cancel", auth, async (req, res) => void res.json(awa
 apiRouter.get("/me/usuals", auth, async (req, res) => void res.json(await usuals(req.user!)));
 apiRouter.get("/me/security-events", auth, async (req, res) => {
   const rows = await query("select restaurant_id, kind, snippet, created_at from security_events where user_id = $1 order by created_at desc limit 20", [req.user!.id]);
-  res.json({ events: rows });
+  res.json({ events: rows.map((r: any) => ({ ...r, restaurant_name: getRestaurant(r.restaurant_id)?.name ?? r.restaurant_id })) });
 });
 
 // ---- Genie chat (server sent events) ----
