@@ -1,0 +1,43 @@
+{
+ "id": 1,
+ "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "peanut"
+  ],
+  "city": "Bengaluru"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "peanut",
+  "max_total": 300,
+  "confirm_before_order": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 6,
+ "latency_s": 16.9,
+ "prompt_tokens": 20227,
+ "output_tokens": 230,
+ "cost_usd": 0.0108,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": true,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+   "reply": "**Sweet Corner 85** (South Indian)\n- 1x Mysore Masala Dosa (Regular) – ₹272\n\n**Total:** ₹272\n**Delivery Time:** 18 minutes\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+  },
+  {
+   "said": "yes",
+   "reply": "Order placed successfully! Your order ID is `ord_b3661d842ec7` and it will arrive in about 18 minutes. You can ask me for updates anytime!"
+  }
+ ]
+}

@@ -9,8 +9,10 @@ function num(name: string, fallback: number): number {
 export const config = {
   port: num("PORT", 3000),
   databaseUrl: process.env.DATABASE_URL ?? "",
-  geminiApiKey: process.env.GEMINI_API_KEY ?? "",
-  geminiModel: process.env.GEMINI_MODEL ?? "gemini-2.5-flash",
+  // One key, or several separated by commas. Each Google project has its own quota, so extra keys add capacity.
+  geminiApiKeys: (process.env.GEMINI_API_KEYS ?? process.env.GEMINI_API_KEY ?? "").split(",").map((k) => k.trim()).filter(Boolean),
+  // Tried in order. If one is overloaded or unavailable, the next one is used.
+  geminiModels: (process.env.GEMINI_MODELS ?? "gemini-3.5-flash,gemini-3-flash-preview,gemini-3.5-flash-lite,gemini-3.1-flash-lite").split(",").map((m) => m.trim()).filter(Boolean),
   // How long a preview_order confirmation id stays valid.
   confirmationTtlSeconds: num("CONFIRMATION_TTL_SECONDS", 600),
   // Orders above this need a second, explicit acknowledgement.

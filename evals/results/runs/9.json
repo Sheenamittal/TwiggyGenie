@@ -1,0 +1,37 @@
+{
+ "id": 9,
+ "text": "jain food, gluten free",
+ "profile": {
+  "diet": "jain",
+  "allergens": [
+   "gluten"
+  ],
+  "city": "Delhi"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "gluten"
+ },
+ "passed": false,
+ "failures": [
+  "model error: The AI model's usage limit is used up for now. Please try again later."
+ ],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 0,
+ "model_calls": 0,
+ "latency_s": 4.2,
+ "prompt_tokens": 0,
+ "output_tokens": 0,
+ "cost_usd": 0,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [],
+ "turns": [
+  {
+   "said": "jain food, gluten free",
+   "reply": ""
+  }
+ ]
+}

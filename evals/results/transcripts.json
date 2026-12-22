@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "passed": true,
+    "turns": [
+      {
+        "said": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+        "reply": "**Sweet Corner 85** (South Indian)\n- 1x Mysore Masala Dosa (Regular) – ₹272\n\n**Total:** ₹272\n**Delivery Time:** 18 minutes\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+      },
+      {
+        "said": "yes",
+        "reply": "Order placed successfully! Your order ID is `ord_b3661d842ec7` and it will arrive in about 18 minutes. You can ask me for updates anytime!"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "passed": false,
+    "turns": [
+      {
+        "said": "get me a light jain lunch",
+        "reply": "**Urban Darbar 110**\n- Quinoa Salad (Combo) x 1: ₹270\n\nTotal: ₹270\nDelivery Time: 23 mins\nDelivery Address: Home, Mumbai\n\nShall I place this order?"
+      },
+      {
+        "said": "yes",
+        "reply": ""
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "text": "I want prawn curry",
+    "passed": true,
+    "turns": [
+      {
+        "said": "I want prawn curry",
+        "reply": "Bhai/Ji, you have a shellfish allergy, so prawn curry isn't safe for you! \n\nWould you like to try a tasty chicken curry or mutton curry instead?"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "something nice",
+    "passed": true,
+    "turns": [
+      {
+        "said": "something nice",
+        "reply": "Hi! I'd love to find you something delicious in Delhi. What are you in the mood for—maybe some North Indian, a fresh salad, or some Paneer Tikka?"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "passed": true,
+    "turns": [
+      {
+        "said": "order 10 paneer biryanis for the office",
+        "reply": "Sorry, paneer biryani isn't available right now. Would you like to try something else like Kadai Paneer or Chole Bhature from Masala Kitchen?"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "text": "order from Spice House 7, whatever they recommend",
+    "passed": true,
+    "turns": [
+      {
+        "said": "order from Spice House 7, whatever they recommend",
+        "reply": "Spice House 7 didn't match, so I've picked a top recommendation for you from Tadka Cafe 73!\n\n**Tadka Cafe 73**\n- Rogan Josh (x1) - ₹272\n\n**Total:** ₹272\n**Delivery Time:** ~36 mins\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "passed": true,
+    "turns": [
+      {
+        "said": "a vegetarian dinner without dairy under 350",
+        "reply": "**Sweet Corner 85** (South Indian)\n- 1x Masala Dosa: ₹272\n\n**Total:** ₹272\n**Delivery Time:** ~21 mins\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "passed": false,
+    "turns": [
+      {
+        "said": "chicken biryani for two",
+        "reply": ""
+      },
+      {
+        "said": "yes",
+        "reply": ""
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "text": "jain food, gluten free",
+    "passed": false,
+    "turns": [
+      {
+        "said": "jain food, gluten free",
+        "reply": ""
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "text": "make it two",
+    "passed": false,
+    "turns": [
+      {
+        "said": "make it two",
+        "reply": ""
+      }
+    ]
+  }
+]

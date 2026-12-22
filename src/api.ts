@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from "node:fs";
 import { Router, type NextFunction, type Request, type Response } from "express";
 import { z } from "zod";
 import { query } from "./db.js";
@@ -7,6 +8,7 @@ import { bearerFrom, createEvalUser, login, signup, updateProfile, userFromToken
 import { addToCart, viewCart } from "./services/cart.js";
 import { cancelOrder, listOrders, placeOrder, previewOrder, trackOrder, usuals } from "./services/orders.js";
 import { getMenu, searchRestaurants } from "./services/search.js";
+import { getHistory, resetConversation, runGenie } from "./agent/genie.js";
 
 declare module "express-serve-static-core" {
   interface Request {
@@ -105,4 +107,53 @@ apiRouter.get("/me/usuals", auth, async (req, res) => void res.json(await usuals
 apiRouter.get("/me/security-events", auth, async (req, res) => {
   const rows = await query("select restaurant_id, kind, snippet, created_at from security_events where user_id = $1 order by created_at desc limit 20", [req.user!.id]);
   res.json({ events: rows });
+});
+
+// ---- Genie chat (server sent events) ----
+apiRouter.post("/genie/chat", limit(60), auth, async (req, res) => {
+  const { message } = parse(z.object({ message: z.string().min(1).max(1000) }), req.body);
+  res.set({ "Content-Type": "text/event-stream", "Cache-Control": "no-cache, no-transform", Connection: "keep-alive", "X-Accel-Buffering": "no" });
+  res.flushHeaders();
+  const send = (event: unknown) => res.write(`data: ${JSON.stringify(event)}\n\n`);
+  try {
+    const token = bearerFrom(req.headers.authorization)!;
+    await runGenie(req.user!, token, `http://127.0.0.1:${req.socket.localPort}/mcp`, message, send);
+  } catch (error) {
+    console.error("genie failure", error);
+    send({ type: "error", message: error instanceof Error ? error.message : "Genie hit a problem." });
+  }
+  res.end();
+});
+apiRouter.get("/genie/history", auth, async (req, res) => void res.json({ messages: await getHistory(req.user!) }));
+apiRouter.delete("/genie/conversation", auth, async (req, res) => {
+  await resetConversation(req.user!);
+  res.json({ ok: true });
+});
+
+// Live order tracking: pushes a status event whenever it changes, until delivery.
+apiRouter.get("/orders/:id/stream", auth, async (req, res) => {
+  res.set({ "Content-Type": "text/event-stream", "Cache-Control": "no-cache, no-transform", Connection: "keep-alive", "X-Accel-Buffering": "no" });
+  res.flushHeaders();
+  let last = "";
+  let open = true;
+  req.on("close", () => { open = false; });
+  while (open) {
+    try {
+      const order = await trackOrder(req.user!, String(req.params.id));
+      if (order.status !== last) { last = order.status; res.write(`data: ${JSON.stringify(order)}\n\n`); }
+      if (order.status === "DELIVERED" || order.status === "CANCELLED") break;
+    } catch (error) {
+      res.write(`data: ${JSON.stringify(error instanceof AppError ? error.toBody() : { error: { code: "INTERNAL_ERROR" } })}\n\n`);
+      break;
+    }
+    await new Promise((r) => setTimeout(r, 1000));
+  }
+  res.end();
+});
+
+// Latest eval results, shown on the public /#/evals page.
+apiRouter.get("/evals/latest", (_req, res) => {
+  const file = "evals/results/latest.json";
+  if (!existsSync(file)) return void res.status(404).json({ error: { code: "NO_RESULTS", message: "No eval run has been saved yet." } });
+  res.type("json").send(readFileSync(file, "utf8"));
 });

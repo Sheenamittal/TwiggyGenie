@@ -1,0 +1,35 @@
+{
+ "id": 11,
+ "text": "make it two",
+ "profile": {
+  "diet": "veg",
+  "allergens": [],
+  "city": "Pune"
+ },
+ "expect": {
+  "asks_clarifying_question": true
+ },
+ "passed": false,
+ "failures": [
+  "did not ask a question",
+  "model error: The AI model's usage limit is used up for now. Please try again later."
+ ],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 0,
+ "model_calls": 0,
+ "latency_s": 1,
+ "prompt_tokens": 0,
+ "output_tokens": 0,
+ "cost_usd": 0,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [],
+ "turns": [
+  {
+   "said": "make it two",
+   "reply": ""
+  }
+ ]
+}

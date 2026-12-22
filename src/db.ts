@@ -108,6 +108,13 @@ create table if not exists security_events (
   created_at timestamptz not null default now(),
   unique (user_id, restaurant_id, kind)
 );
+create table if not exists conversations (
+  user_id text primary key references users(id) on delete cascade,
+  contents jsonb not null default '[]',
+  display jsonb not null default '[]',
+  state jsonb not null default '{}',
+  updated_at timestamptz not null default now()
+);
 `;
 
 export async function migrate(): Promise<void> {

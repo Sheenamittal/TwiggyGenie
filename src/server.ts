@@ -38,9 +38,10 @@ export async function createApp() {
   app.all("/mcp", (_req, res) => void res.status(405).json({ jsonrpc: "2.0", error: { code: -32000, message: "Use POST (stateless Streamable HTTP)." }, id: null }));
   app.use("/api", apiRouter);
 
-  if (existsSync("web/dist")) {
-    app.use(express.static("web/dist"));
-    app.get(/^(?!\/(api|mcp)\b).*/, (_req, res) => void res.sendFile("index.html", { root: "web/dist" }));
+  const webDist = process.env.WEB_DIST ?? "web/dist";
+  if (existsSync(webDist)) {
+    app.use(express.static(webDist));
+    app.get(/^(?!\/(api|mcp)\b).*/, (_req, res) => void res.sendFile("index.html", { root: webDist }));
   }
 
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

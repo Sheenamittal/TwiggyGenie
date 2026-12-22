@@ -1,5 +1,8 @@
 .env
 node_modules/
 dist/
+web/dist/
 .DS_Store
 *.log
+twiggy_genie_v1/
+evals/results/*.tmp

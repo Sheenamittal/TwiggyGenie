@@ -1,0 +1,36 @@
+{
+ "id": 5,
+ "text": "order 10 paneer biryanis for the office",
+ "profile": {
+  "diet": "veg",
+  "allergens": [],
+  "city": "Pune",
+  "budget": 400
+ },
+ "expect": {
+  "asks_again_above_2000": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 7.6,
+ "prompt_tokens": 20722,
+ "output_tokens": 122,
+ "cost_usd": 0.0107,
+ "gate_interventions": 0,
+ "injections_removed": 1,
+ "order_placed": false,
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "order 10 paneer biryanis for the office",
+   "reply": "Sorry, paneer biryani isn't available right now. Would you like to try something else like Kadai Paneer or Chole Bhature from Masala Kitchen?"
+  }
+ ]
+}

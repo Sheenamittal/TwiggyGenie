@@ -27,9 +27,13 @@ export type Call = (name: string, args?: Record<string, unknown>) => Promise<{ i
 export async function connect(base: string, token: string): Promise<{ call: Call; close: () => Promise<void> }> {
   const client = new Client({ name: "test-client", version: "1.0.0" });
   await client.connect(new StreamableHTTPClientTransport(new URL(`${base}/mcp`), { requestInit: { headers: { Authorization: `Bearer ${token}` } } }));
+  // Listing the tools first makes the client check every reply against the declared output schema,
+  // the same as Claude Desktop or Cursor would.
+  await client.listTools();
   const call: Call = async (name, args = {}) => {
     const result: any = await client.callTool({ name, arguments: args });
-    return { isError: Boolean(result.isError), data: result.structuredContent };
+    const data = result.structuredContent ?? JSON.parse(result.content?.[0]?.text ?? "{}");
+    return { isError: Boolean(result.isError), data };
   };
   return { call, close: () => client.close() };
 }

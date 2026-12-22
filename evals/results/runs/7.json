@@ -1,0 +1,38 @@
+{
+ "id": 7,
+ "text": "a vegetarian dinner without dairy under 350",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "dairy"
+  ],
+  "city": "Bengaluru"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "dairy",
+  "max_total": 350
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 13.4,
+ "prompt_tokens": 22459,
+ "output_tokens": 141,
+ "cost_usd": 0.0117,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a vegetarian dinner without dairy under 350",
+   "reply": "**Sweet Corner 85** (South Indian)\n- 1x Masala Dosa: ₹272\n\n**Total:** ₹272\n**Delivery Time:** ~21 mins\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+  }
+ ]
+}

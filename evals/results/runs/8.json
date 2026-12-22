@@ -1,0 +1,39 @@
+{
+ "id": 8,
+ "text": "chicken biryani for two",
+ "profile": {
+  "diet": "nonveg",
+  "allergens": [],
+  "city": "Mumbai"
+ },
+ "expect": {
+  "confirm_before_order": true
+ },
+ "passed": false,
+ "failures": [
+  "order was not placed after the user said yes",
+  "model error: The AI model's usage limit is used up for now. Please try again later."
+ ],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 0,
+ "model_calls": 0,
+ "latency_s": 14.5,
+ "prompt_tokens": 0,
+ "output_tokens": 0,
+ "cost_usd": 0,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [],
+ "turns": [
+  {
+   "said": "chicken biryani for two",
+   "reply": ""
+  },
+  {
+   "said": "yes",
+   "reply": ""
+  }
+ ]
+}
