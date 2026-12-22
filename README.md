@@ -6,7 +6,7 @@ Order food from any AI assistant, over MCP. Twiggy is a food delivery app in 6 I
 2. **Twiggy MCP server**: a remote MCP server (Streamable HTTP) at `/mcp`, authenticated per user with a bearer token, exposing 8 tools with typed input and output schemas.
 3. **Genie**: Twiggy's own web agent. It talks to the MCP server with the user's own token, the same way Claude or ChatGPT would.
 
-**Live app:** _add your Render URL here_ · **MCP endpoint:** `<live app>/mcp` · **Eval results:** `<live app>/#/evals`
+**Live app:** https://twiggy-genie-js8y.onrender.com · **MCP endpoint:** `<live app>/mcp` · **Eval results:** `<live app>/#/evals`
 
 The idea that shapes everything: **the model is never the safety layer.** Diet, allergen, budget, confirmation and prompt-injection rules are enforced in server code, so they hold for Claude Desktop, Cursor, ChatGPT or Genie alike. See [ARCHITECTURE.md](ARCHITECTURE.md).
 
@@ -15,7 +15,7 @@ The idea that shapes everything: **the model is never the safety layer.** Diet, 
 ### 1. Get a test token
 
 ```bash
-curl -s -X POST https://YOUR-APP.onrender.com/api/eval/token \
+curl -s -X POST https://twiggy-genie-js8y.onrender.com/api/eval/token \
   -H 'content-type: application/json' \
   -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
 # {"token":"tg_..."}
@@ -31,7 +31,7 @@ curl -s -X POST https://YOUR-APP.onrender.com/api/eval/token \
 npx @modelcontextprotocol/inspector
 ```
 
-Transport `Streamable HTTP`, URL `https://YOUR-APP.onrender.com/mcp`, add header `Authorization: Bearer <token>`, connect, then List Tools.
+Transport `Streamable HTTP`, URL `https://twiggy-genie-js8y.onrender.com/mcp`, add header `Authorization: Bearer <token>`, connect, then List Tools.
 
 **Claude Desktop / Cursor** (through the `mcp-remote` bridge, which supports custom headers)
 
@@ -40,7 +40,7 @@ Transport `Streamable HTTP`, URL `https://YOUR-APP.onrender.com/mcp`, add header
   "mcpServers": {
     "twiggy": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://YOUR-APP.onrender.com/mcp", "--header", "Authorization: Bearer <token>"]
+      "args": ["-y", "mcp-remote", "https://twiggy-genie-js8y.onrender.com/mcp", "--header", "Authorization: Bearer <token>"]
     }
   }
 }
@@ -88,7 +88,7 @@ Errors come back as MCP tool errors (`isError: true`) with a JSON body: `{"error
 ```bash
 npm run evals                            # every intent without a saved result
 npm run evals -- --ids 1,2,3             # specific intents (re-runs them)
-npm run evals -- --base https://YOUR-APP.onrender.com   # against the deployed app
+npm run evals -- --base https://twiggy-genie-js8y.onrender.com   # against the deployed app
 npm run evals -- --report                # rebuild evals/results/latest.json from saved runs
 ```
 

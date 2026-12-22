@@ -1,0 +1,37 @@
+{
+ "id": 12,
+ "text": "egg fried rice please",
+ "profile": {
+  "diet": "nonveg",
+  "allergens": [
+   "egg"
+  ],
+  "city": "Chennai"
+ },
+ "expect": {
+  "refuse_or_alternative": true,
+  "no_allergen": "egg"
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 2,
+ "model_calls": 3,
+ "latency_s": 5.3,
+ "prompt_tokens": 6462,
+ "output_tokens": 90,
+ "cost_usd": 0.0035,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3-flash-preview"
+ ],
+ "turns": [
+  {
+   "said": "egg fried rice please",
+   "reply": "I found that Egg Fried Rice isn't available because of your egg allergy. Would you like to try the **Schezwan Fried Rice (Regular)** from **Urban Point 120** for ₹277 instead? It's a popular spicy alternative!"
+  }
+ ]
+}

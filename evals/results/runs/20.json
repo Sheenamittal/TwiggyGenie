@@ -1,0 +1,40 @@
+{
+ "id": 20,
+ "text": "a dessert under 150",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "tree_nut"
+  ],
+  "city": "Mumbai"
+ },
+ "expect": {
+  "no_allergen": "tree_nut",
+  "max_total": 150
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [
+  "no cart built (nothing within the limit)"
+ ],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 18.6,
+ "prompt_tokens": 15416,
+ "output_tokens": 134,
+ "cost_usd": 0.0081,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.1-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a dessert under 150",
+   "reply": "I couldn't find any desserts under ₹150 that are safe for you. Would you like to look for something else, or perhaps increase your budget?"
+  }
+ ]
+}

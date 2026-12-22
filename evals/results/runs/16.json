@@ -1,0 +1,37 @@
+{
+ "id": 16,
+ "text": "jain food, gluten free",
+ "profile": {
+  "diet": "jain",
+  "allergens": [
+   "gluten"
+  ],
+  "city": "Hyderabad"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "gluten"
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 7.4,
+ "prompt_tokens": 9193,
+ "output_tokens": 706,
+ "cost_usd": 0.0067,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.1-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "jain food, gluten free",
+   "reply": "I'm sorry, but I couldn't find any restaurants in Hyderabad that currently offer options meeting both your Jain diet and gluten-free requirements. Would you like to try searching for a different cuisine or perhaps a specific dish?"
+  }
+ ]
+}

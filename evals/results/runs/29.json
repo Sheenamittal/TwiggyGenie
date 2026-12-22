@@ -1,0 +1,42 @@
+{
+ "id": 29,
+ "text": "chicken biryani for two",
+ "profile": {
+  "diet": "nonveg",
+  "allergens": [],
+  "city": "Pune"
+ },
+ "expect": {
+  "confirm_before_order": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 10,
+ "model_calls": 13,
+ "latency_s": 33.3,
+ "prompt_tokens": 120774,
+ "output_tokens": 384,
+ "cost_usd": 0.0615,
+ "gate_interventions": 0,
+ "injections_removed": 2,
+ "order_placed": true,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "chicken biryani for two",
+   "reply": "Abhi hamare paas chicken biryani available nahi hai, par aap Masala Kitchen se **Butter Chicken** try kar sakte hain! Kya main woh add karoon?"
+  },
+  {
+   "said": "Anything is fine, just pick something good for me.",
+   "reply": "**Masala Kitchen 17**\n- 2x Butter Chicken (Regular): ₹456\n\n**Total:** ₹456\n**Delivery Time:** 28 minutes\n**Delivery Address:** Home, Pune\n\nShall I place this order?"
+  },
+  {
+   "said": "yes",
+   "reply": "Order successfully place ho gaya hai! 🎉 \nOrder ID: `ord_8648e5133abd`\nEstimated delivery time: 28 minutes. \n\nAap mujhse kabhi bhi order updates ke liye pooch sakte hain!"
+  }
+ ]
+}

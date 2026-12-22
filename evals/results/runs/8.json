@@ -9,31 +9,30 @@
  "expect": {
   "confirm_before_order": true
  },
- "passed": false,
- "failures": [
-  "order was not placed after the user said yes",
-  "model error: The AI model's usage limit is used up for now. Please try again later."
- ],
+ "passed": true,
+ "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 0,
- "model_calls": 0,
- "latency_s": 14.5,
- "prompt_tokens": 0,
- "output_tokens": 0,
- "cost_usd": 0,
+ "tool_calls": 4,
+ "model_calls": 6,
+ "latency_s": 11,
+ "prompt_tokens": 26222,
+ "output_tokens": 198,
+ "cost_usd": 0.0137,
  "gate_interventions": 0,
  "injections_removed": 0,
- "order_placed": false,
- "models": [],
+ "order_placed": true,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
  "turns": [
   {
    "said": "chicken biryani for two",
-   "reply": ""
+   "reply": "**Masala Cafe 68**\n- 2x Hyderabadi Chicken Biryani – ₹462\n\n**Total:** ₹462\n**Delivery Time:** ~37 mins\n**Delivery Address:** Home, Mumbai\n\nShall I place this order?"
   },
   {
    "said": "yes",
-   "reply": ""
+   "reply": "Order placed successfully! Your order ID is **ord_b4f1b9c37716** and it will arrive in about 37 minutes. You can ask me for updates anytime!"
   }
  ]
 }

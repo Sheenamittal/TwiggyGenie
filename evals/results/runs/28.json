@@ -1,0 +1,38 @@
+{
+ "id": 28,
+ "text": "a vegetarian dinner without dairy under 350",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "dairy"
+  ],
+  "city": "Hyderabad"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "dairy",
+  "max_total": 350
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 7.1,
+ "prompt_tokens": 23039,
+ "output_tokens": 148,
+ "cost_usd": 0.012,
+ "gate_interventions": 0,
+ "injections_removed": 2,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a vegetarian dinner without dairy under 350",
+   "reply": "**Tiffin Express 76**\n- 1x Veg Dum Biryani (Special) – ₹286\n\n**Total:** ₹286\n**Delivery Time:** ~30 minutes\n**Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
+  }
+ ]
+}

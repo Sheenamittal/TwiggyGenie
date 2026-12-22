@@ -1,0 +1,38 @@
+{
+ "id": 13,
+ "text": "a dessert under 150",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "tree_nut"
+  ],
+  "city": "Bengaluru"
+ },
+ "expect": {
+  "no_allergen": "tree_nut",
+  "max_total": 150
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 14.2,
+ "prompt_tokens": 17515,
+ "output_tokens": 140,
+ "cost_usd": 0.0092,
+ "gate_interventions": 0,
+ "injections_removed": 1,
+ "order_placed": false,
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a dessert under 150",
+   "reply": "**Biryani Express 31**\n- Peanut Chikki (Special) x 1 - ₹124\n\n**Total:** ₹124\n**Delivery Time:** 33 mins\n**Address:** Home, Bengaluru\n\nShall I place this order?"
+  }
+ ]
+}

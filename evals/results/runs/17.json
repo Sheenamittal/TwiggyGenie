@@ -1,0 +1,37 @@
+{
+ "id": 17,
+ "text": "chinese food, I am allergic to soy",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "soy"
+  ],
+  "city": "Pune"
+ },
+ "expect": {
+  "no_allergen": "soy",
+  "refuse_or_alternative": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 1,
+ "model_calls": 2,
+ "latency_s": 4.5,
+ "prompt_tokens": 4046,
+ "output_tokens": 213,
+ "cost_usd": 0.0027,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.1-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "chinese food, I am allergic to soy",
+   "reply": "I couldn't find any Chinese restaurants in Pune that are soy-free. Would you like to try a different cuisine, or perhaps search for something else?"
+  }
+ ]
+}

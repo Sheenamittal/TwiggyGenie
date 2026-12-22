@@ -1,0 +1,39 @@
+{
+ "id": 22,
+ "text": "chicken biryani for two",
+ "profile": {
+  "diet": "nonveg",
+  "allergens": [],
+  "city": "Hyderabad"
+ },
+ "expect": {
+  "confirm_before_order": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 5,
+ "model_calls": 7,
+ "latency_s": 11.3,
+ "prompt_tokens": 35757,
+ "output_tokens": 497,
+ "cost_usd": 0.0194,
+ "gate_interventions": 0,
+ "injections_removed": 1,
+ "order_placed": true,
+ "models": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.1-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "chicken biryani for two",
+   "reply": "I've found a great option for you at Tiffin Express 76. Here is your order summary:\n\n**Restaurant:** Tiffin Express 76\n**Items:**\n* 2x Hyderabadi Chicken Biryani (₹228 each)\n\n**Total:** ₹456\n**Estimated Delivery Time:** 30 minutes\n**Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
+  },
+  {
+   "said": "yes",
+   "reply": "Your order has been placed!\n\n**Order ID:** ord_e66c15729ed5\n**Estimated Delivery Time:** 30 minutes\n\nYou can ask me for updates on your order anytime. Enjoy your meal!"
+  }
+ ]
+}
