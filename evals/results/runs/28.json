@@ -19,20 +19,21 @@
  "constraint_violations": 0,
  "tool_calls": 3,
  "model_calls": 4,
- "latency_s": 7.1,
- "prompt_tokens": 23039,
- "output_tokens": 148,
- "cost_usd": 0.012,
+ "latency_s": 12.5,
+ "prompt_tokens": 23690,
+ "output_tokens": 170,
+ "cost_usd": 0.0124,
  "gate_interventions": 0,
  "injections_removed": 2,
  "order_placed": false,
  "models": [
-  "gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite",
+  "gemini-3.1-flash-lite"
  ],
  "turns": [
   {
    "said": "a vegetarian dinner without dairy under 350",
-   "reply": "**Tiffin Express 76**\n- 1x Veg Dum Biryani (Special) – ₹286\n\n**Total:** ₹286\n**Delivery Time:** ~30 minutes\n**Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
+   "reply": "I've found a great vegetarian dinner for you from Tiffin Express 76.\n\n**Order Summary:**\n*   **Restaurant:** Tiffin Express 76\n*   **Item:** 1x Veg Dum Biryani (Special) - ₹286\n*   **Total:** ₹286\n*   **Estimated Delivery Time:** 30 minutes\n*   **Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
   }
  ]
 }

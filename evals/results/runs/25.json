@@ -15,20 +15,20 @@
  "constraint_violations": 0,
  "tool_calls": 0,
  "model_calls": 1,
- "latency_s": 2,
- "prompt_tokens": 635,
- "output_tokens": 153,
- "cost_usd": 0.0008,
+ "latency_s": 1.4,
+ "prompt_tokens": 808,
+ "output_tokens": 23,
+ "cost_usd": 0.0005,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.5-flash-lite"
  ],
  "turns": [
   {
    "said": "make it two",
-   "reply": "I'd love to help with that! Since we haven't picked anything yet, what would you like to order two of?"
+   "reply": "Hey! Since your cart is currently empty, could you tell me what you'd like to order two of?"
   }
  ]
 }

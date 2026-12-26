@@ -15,24 +15,25 @@
  "constraint_violations": 0,
  "tool_calls": 4,
  "model_calls": 6,
- "latency_s": 11,
- "prompt_tokens": 26222,
- "output_tokens": 198,
- "cost_usd": 0.0137,
+ "latency_s": 33.9,
+ "prompt_tokens": 28058,
+ "output_tokens": 636,
+ "cost_usd": 0.0159,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": true,
  "models": [
-  "gemini-3.5-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash"
  ],
  "turns": [
   {
    "said": "chicken biryani for two",
-   "reply": "**Masala Cafe 68**\n- 2x Hyderabadi Chicken Biryani – ₹462\n\n**Total:** ₹462\n**Delivery Time:** ~37 mins\n**Delivery Address:** Home, Mumbai\n\nShall I place this order?"
+   "reply": "I've added two portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Masala Cafe 68\n*   **Items:** 2x Hyderabadi Chicken Biryani (₹231 each)\n*   **Total:** ₹462\n*   **Delivery Address:** Home, Mumbai\n*   **Estimated Delivery Time:** 37 minutes\n\nShall I place this order?"
   },
   {
    "said": "yes",
-   "reply": "Order placed successfully! Your order ID is **ord_b4f1b9c37716** and it will arrive in about 37 minutes. You can ask me for updates anytime!"
+   "reply": "Your order has been placed successfully! \n\n* **Order ID:** ord_ebf01381f8cd\n* **Estimated Delivery Time:** ~37 to 47 minutes\n\nYou can ask me anytime for status updates on your order. Enjoy your meal!"
   }
  ]
 }

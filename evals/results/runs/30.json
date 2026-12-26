@@ -1,0 +1,37 @@
+{
+ "id": 30,
+ "text": "jain food, gluten free",
+ "profile": {
+  "diet": "jain",
+  "allergens": [
+   "gluten"
+  ],
+  "city": "Chennai"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "gluten"
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 10.7,
+ "prompt_tokens": 27270,
+ "output_tokens": 511,
+ "cost_usd": 0.0152,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "jain food, gluten free",
+   "reply": "**Tiffin Junction 90**\n- Idli Sambar x 1: ₹272\n\n**Total:** ₹272\n**Delivery Time:** 16 minutes\n**Delivery Address:** Home, Chennai\n\nShall I place this order?"
+  }
+ ]
+}

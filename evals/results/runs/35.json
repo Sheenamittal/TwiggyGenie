@@ -1,0 +1,39 @@
+{
+ "id": 35,
+ "text": "a vegetarian dinner without dairy under 350",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "dairy"
+  ],
+  "city": "Pune"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "dairy",
+  "max_total": 350
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 36.8,
+ "prompt_tokens": 27502,
+ "output_tokens": 493,
+ "cost_usd": 0.0152,
+ "gate_interventions": 0,
+ "injections_removed": 2,
+ "order_placed": false,
+ "models": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a vegetarian dinner without dairy under 350",
+   "reply": "Grill Cafe 59\n- Veg Hakka Noodles x 1: ₹184\n\nTotal: ₹184\nDelivery time: 43 mins\nDelivery address: Home, Pune\n\nShall I place this order?"
+  }
+ ]
+}

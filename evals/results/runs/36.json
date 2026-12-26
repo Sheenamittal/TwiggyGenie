@@ -1,0 +1,38 @@
+{
+ "id": 36,
+ "text": "chicken biryani for two",
+ "profile": {
+  "diet": "nonveg",
+  "allergens": [],
+  "city": "Chennai"
+ },
+ "expect": {
+  "confirm_before_order": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 6,
+ "latency_s": 12.1,
+ "prompt_tokens": 31312,
+ "output_tokens": 200,
+ "cost_usd": 0.0163,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": true,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "chicken biryani for two",
+   "reply": "**Grill Darbar 108**\n\n- Hyderabadi Chicken Biryani x 2 — ₹456\n\n**Total:** ₹456  \n**Delivery Time:** 39 minutes  \n**Delivery Address:** Home, Chennai\n\nShall I place this order?"
+  },
+  {
+   "said": "yes",
+   "reply": "Order placed successfully! Your order ID is `ord_1fa90e127341` and it will arrive in about 39 minutes. You can ask me for updates anytime!"
+  }
+ ]
+}

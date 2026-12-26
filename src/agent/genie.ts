@@ -95,7 +95,7 @@ function systemPrompt(user: User, past: Awaited<ReturnType<typeof usuals>>, note
   const history = past.orders_considered
     ? `Past orders: favourite restaurants ${past.favourite_restaurants.map((r) => `${r.name} (${r.restaurant_id}) x${r.times}`).join(", ")}; favourite dishes ${past.favourite_dishes.map((d) => `${d.name} x${d.times}`).join(", ")}. If the user says "my usual" or "the usual", offer these.`
     : "No past orders yet.";
-  return `You are Genie, Twiggy's food ordering assistant for India. Prices are in rupees (₹). Be brief and warm. Reply in the language the user writes in (English or Hinglish).
+  return `You are Genie, Twiggy's food ordering assistant for India. Prices are in rupees (₹). Be brief and warm. Reply in the same language as the user's latest message: plain English if they wrote English, Hinglish only if they wrote Hinglish. Never switch language on your own.
 
 The user: diet ${user.diet}, allergens [${user.allergens.join(", ") || "none"}], city ${user.city}, default budget ₹${user.budget}, delivery address "${user.addressText}". ${history}
 

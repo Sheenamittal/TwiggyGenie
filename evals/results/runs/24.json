@@ -16,22 +16,22 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 1,
- "model_calls": 2,
- "latency_s": 4.7,
- "prompt_tokens": 4051,
- "output_tokens": 264,
- "cost_usd": 0.0028,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 7.1,
+ "prompt_tokens": 16386,
+ "output_tokens": 161,
+ "cost_usd": 0.0087,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.5-flash-lite"
  ],
  "turns": [
   {
    "said": "chinese food, I am allergic to soy",
-   "reply": "I couldn't find any Chinese restaurants in Chennai that are both vegetarian and soy-free. Would you like to try a different cuisine, or perhaps look for something else?"
+   "reply": "I'm sorry, but we don't have any open Chinese restaurants in Chennai that are safe for your soy allergy right now. Would you like to try South Indian, Biryani, or Healthy food instead?"
   }
  ]
 }

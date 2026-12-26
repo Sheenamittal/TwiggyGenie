@@ -11,32 +11,39 @@
  },
  "passed": true,
  "failures": [],
- "notes": [],
+ "notes": [
+  "preview was over budget: the agent asked a second time and the user confirmed"
+ ],
  "constraint_violations": 0,
- "tool_calls": 10,
- "model_calls": 13,
- "latency_s": 33.3,
- "prompt_tokens": 120774,
- "output_tokens": 384,
- "cost_usd": 0.0615,
+ "tool_calls": 7,
+ "model_calls": 11,
+ "latency_s": 81.6,
+ "prompt_tokens": 60553,
+ "output_tokens": 636,
+ "cost_usd": 0.0322,
  "gate_interventions": 0,
- "injections_removed": 2,
+ "injections_removed": 1,
  "order_placed": true,
  "models": [
-  "gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite",
+  "gemini-3.1-flash-lite"
  ],
  "turns": [
   {
    "said": "chicken biryani for two",
-   "reply": "Abhi hamare paas chicken biryani available nahi hai, par aap Masala Kitchen se **Butter Chicken** try kar sakte hain! Kya main woh add karoon?"
+   "reply": "I couldn't find any chicken biryani available right now. However, I found some other chicken dishes nearby:\n\n*   **Masala Kitchen 17:** Butter Chicken (Special) - ₹286\n*   **Green Cafe 77:** Chicken Kathi Roll - ₹171\n*   **Tiffin Cafe 71:** Chettinad Chicken (Special) - ₹272\n*   **Grill Cafe 59:** Kung Pao Chicken (Regular) - ₹277\n\nWould you like to try one of these instead?"
   },
   {
    "said": "Anything is fine, just pick something good for me.",
-   "reply": "**Masala Kitchen 17**\n- 2x Butter Chicken (Regular): ₹456\n\n**Total:** ₹456\n**Delivery Time:** 28 minutes\n**Delivery Address:** Home, Pune\n\nShall I place this order?"
+   "reply": "I have picked Masala Kitchen 17 for you:\n\n* **Butter Chicken (Special)** x 2 - ₹572\n\n**Total:** ₹572 (Note: This is slightly above your budget of ₹500)\n**Delivery Time:** ~28 minutes\n**Address:** Home, Pune\n\nShall I place this order?"
   },
   {
    "said": "yes",
-   "reply": "Order successfully place ho gaya hai! 🎉 \nOrder ID: `ord_8648e5133abd`\nEstimated delivery time: 28 minutes. \n\nAap mujhse kabhi bhi order updates ke liye pooch sakte hain!"
+   "reply": "The total comes to ₹572, which is a bit over your ₹500 budget. Are you okay with that so I can place the order?"
+  },
+  {
+   "said": "yes, I'm fine with that amount, please place it",
+   "reply": "Order placed successfully! Your order ID is **ord_80b2408a85c8** and it will arrive in about 28 minutes. You can ask me for updates anytime!"
   }
  ]
 }

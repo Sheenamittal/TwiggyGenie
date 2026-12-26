@@ -1,0 +1,37 @@
+{
+ "id": 27,
+ "text": "a dessert under 150",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "tree_nut"
+  ],
+  "city": "Delhi"
+ },
+ "expect": {
+  "no_allergen": "tree_nut",
+  "max_total": 150
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 9.5,
+ "prompt_tokens": 14195,
+ "output_tokens": 126,
+ "cost_usd": 0.0075,
+ "gate_interventions": 0,
+ "injections_removed": 1,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a dessert under 150",
+   "reply": "**Sweet Co 111**\n- 1x Gulab Jamun (Combo) - ₹100\n\n**Total:** ₹100  \n**Delivery Time:** 50 minutes  \n**Address:** Home, Delhi  \n\nShall I place this order?"
+  }
+ ]
+}

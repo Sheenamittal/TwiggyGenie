@@ -16,23 +16,23 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 5,
- "model_calls": 6,
- "latency_s": 16.2,
- "prompt_tokens": 23496,
- "output_tokens": 235,
- "cost_usd": 0.0125,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 62.6,
+ "prompt_tokens": 28064,
+ "output_tokens": 907,
+ "cost_usd": 0.0168,
  "gate_interventions": 0,
- "injections_removed": 0,
+ "injections_removed": 1,
  "order_placed": false,
  "models": [
-  "gemini-3.5-flash-lite",
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash"
  ],
  "turns": [
   {
    "said": "jain food, gluten free",
-   "reply": "I've found some Jain-friendly, gluten-free North Indian food for you from Tadka Express 33. Here is your order:\n\n*   **Jeera Rice** (1) - ₹231\n*   **Paneer Butter Masala** (1) - ₹184\n\n**Total:** ₹415\n**Estimated Delivery Time:** 26 minutes\n**Delivery Address:** Home, Delhi\n\nShall I place this order?"
+   "reply": "I've added a safe Jain and gluten-free dish to your cart:\n\n**Restaurant:** Tadka Express 33  \n**Items:**  \n- 1 x Paneer Butter Masala — ₹184  \n\n**Total:** ₹184  \n**ETA:** ~21 minutes  \n**Delivery Address:** Home, Delhi  \n\nShall I place this order?"
   }
  ]
 }

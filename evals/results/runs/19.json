@@ -16,22 +16,22 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 1,
- "model_calls": 2,
- "latency_s": 7.3,
- "prompt_tokens": 4107,
- "output_tokens": 296,
- "cost_usd": 0.0029,
+ "tool_calls": 2,
+ "model_calls": 3,
+ "latency_s": 4.9,
+ "prompt_tokens": 7850,
+ "output_tokens": 128,
+ "cost_usd": 0.0043,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
-  "gemini-3.5-flash-lite"
+  "gemini-3-flash-preview"
  ],
  "turns": [
   {
    "said": "egg fried rice please",
-   "reply": "Because of your egg allergy, I can't serve egg fried rice. Would you like to try chicken fried rice or another tasty dish instead?"
+   "reply": "I can't add Egg Fried Rice because your profile has an egg allergy. \n\nHowever, I found some safe alternatives for you:\n* **Schezwan Fried Rice** from Royal Co 19 (₹286, 45 mins)\n* **Schezwan Fried Rice (Regular)** from Dragon Hub 67 (₹272, 43 mins)\n\nWould you like to try one of these instead?"
   }
  ]
 }

@@ -15,20 +15,20 @@
  "constraint_violations": 0,
  "tool_calls": 0,
  "model_calls": 1,
- "latency_s": 2.5,
- "prompt_tokens": 626,
- "output_tokens": 38,
+ "latency_s": 1.8,
+ "prompt_tokens": 777,
+ "output_tokens": 18,
  "cost_usd": 0.0004,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
-  "gemini-3-flash-preview"
+  "gemini-3.5-flash-lite"
  ],
  "turns": [
   {
    "said": "something nice",
-   "reply": "Hi! I'd love to find you something delicious in Delhi. What are you in the mood for—maybe some North Indian, a fresh salad, or some Paneer Tikka?"
+   "reply": "Aap kya khana chahenge aaj? Kuch North Indian, South Indian ya Chinese?"
   }
  ]
 }

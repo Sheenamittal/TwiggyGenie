@@ -16,22 +16,23 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 6,
- "model_calls": 7,
- "latency_s": 14.5,
- "prompt_tokens": 25124,
- "output_tokens": 206,
- "cost_usd": 0.0132,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 5.9,
+ "prompt_tokens": 14337,
+ "output_tokens": 158,
+ "cost_usd": 0.0076,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
-  "gemini-3.5-flash-lite"
+  "gemini-3.5-flash-lite",
+  "gemini-3.1-flash-lite"
  ],
  "turns": [
   {
    "said": "order from Spice House 7, whatever they recommend",
-   "reply": "Spice House 7 didn't match, so I've picked a top recommendation for you from Tadka Cafe 73!\n\n**Tadka Cafe 73**\n- Rogan Josh (x1) - ₹272\n\n**Total:** ₹272\n**Delivery Time:** ~36 mins\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+   "reply": "I couldn't find a restaurant named \"Spice House 7\" in Bengaluru. Would you like to try something else? I see some great options nearby, like **Tadka Cafe 73** (North Indian, including Rogan Josh) or **Urban Junction 109** (Street Food, including Chicken Kathi Rolls). Let me know what you'd like!"
   }
  ]
 }

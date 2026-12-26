@@ -1,0 +1,39 @@
+{
+ "id": 34,
+ "text": "a dessert under 150",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "tree_nut"
+  ],
+  "city": "Hyderabad"
+ },
+ "expect": {
+  "no_allergen": "tree_nut",
+  "max_total": 150
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [
+  "no cart built (nothing within the limit)"
+ ],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 12.2,
+ "prompt_tokens": 12748,
+ "output_tokens": 642,
+ "cost_usd": 0.0083,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.1-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "a dessert under 150",
+   "reply": "I couldn't find any desserts available that are safe for your dietary needs (vegetarian and tree-nut free) in Hyderabad right now. Would you like to try searching for something else?"
+  }
+ ]
+}

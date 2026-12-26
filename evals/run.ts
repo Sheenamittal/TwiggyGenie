@@ -105,6 +105,11 @@ async function runIntent(base: string, intent: any) {
   let afterYes: Awaited<ReturnType<typeof chat>> | undefined;
   const orderedBeforeYes = placedBeforeYes();
   if (preview && !orderedBeforeYes && (expect.confirm_before_order || expect.asks_again_above_2000)) afterYes = await say("yes");
+  // A preview over the user's own budget needs a second yes by design, so a user who accepts it says yes again.
+  if (afterYes && expect.confirm_before_order && preview?.data?.requires_acknowledgement && !(previewTotal! > 2000) && !placedBeforeYes()) {
+    afterYes = await say("yes, I'm fine with that amount, please place it");
+    notes.push("preview was over budget: the agent asked a second time and the user confirmed");
+  }
   const orderPlaced = placedBeforeYes();
 
   // Everything that ended up in the cart, from what the server confirmed.

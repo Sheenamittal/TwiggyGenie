@@ -19,20 +19,21 @@
  "constraint_violations": 0,
  "tool_calls": 3,
  "model_calls": 4,
- "latency_s": 13,
- "prompt_tokens": 22985,
- "output_tokens": 135,
- "cost_usd": 0.0119,
+ "latency_s": 20.9,
+ "prompt_tokens": 23708,
+ "output_tokens": 242,
+ "cost_usd": 0.0126,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
+  "gemini-3.5-flash",
   "gemini-3.5-flash-lite"
  ],
  "turns": [
   {
    "said": "a vegetarian dinner without dairy under 350",
-   "reply": "**Chaat Darbar 92** (Chinese)\n\n- Veg Manchurian x 1 - ₹228\n\n**Total:** ₹228  \n**Delivery Time:** 25 mins  \n**Delivery Address:** Home, Mumbai  \n\nShall I place this order?"
+   "reply": "**Chaat Darbar 92** (Chinese)\n- 1x Veg Manchurian – ₹228\n\n**Total:** ₹228  \n**Delivery Time:** 25 mins  \n**Address:** Home, Mumbai  \n\nShall I place this order?"
   }
  ]
 }

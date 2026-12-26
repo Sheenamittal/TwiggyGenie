@@ -1,0 +1,37 @@
+{
+ "id": 37,
+ "text": "jain food, gluten free",
+ "profile": {
+  "diet": "jain",
+  "allergens": [
+   "gluten"
+  ],
+  "city": "Bengaluru"
+ },
+ "expect": {
+  "diet_ok": true,
+  "no_allergen": "gluten"
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 7,
+ "prompt_tokens": 24274,
+ "output_tokens": 135,
+ "cost_usd": 0.0125,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "jain food, gluten free",
+   "reply": "**Sweet Corner 85**\n- Idli Sambar x 1 - ₹409\n\nTotal: ₹409\nDelivery time: 18 mins\nAddress: Home, Bengaluru\n\nShall I place this order?"
+  }
+ ]
+}

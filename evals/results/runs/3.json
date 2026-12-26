@@ -16,12 +16,12 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 1,
- "model_calls": 2,
- "latency_s": 5.2,
- "prompt_tokens": 4085,
- "output_tokens": 263,
- "cost_usd": 0.0028,
+ "tool_calls": 2,
+ "model_calls": 3,
+ "latency_s": 4.7,
+ "prompt_tokens": 6560,
+ "output_tokens": 73,
+ "cost_usd": 0.0035,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
@@ -31,7 +31,7 @@
  "turns": [
   {
    "said": "I want prawn curry",
-   "reply": "Bhai/Ji, you have a shellfish allergy, so prawn curry isn't safe for you! \n\nWould you like to try a tasty chicken curry or mutton curry instead?"
+   "reply": "Prawn curry contains shellfish, which is in your allergy list, so I cannot find any safe matches for it. Would you like to try a chicken, mutton, or fish dish instead?"
   }
  ]
 }

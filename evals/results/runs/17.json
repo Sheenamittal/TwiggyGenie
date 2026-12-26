@@ -18,10 +18,10 @@
  "constraint_violations": 0,
  "tool_calls": 1,
  "model_calls": 2,
- "latency_s": 4.5,
- "prompt_tokens": 4046,
- "output_tokens": 213,
- "cost_usd": 0.0027,
+ "latency_s": 3,
+ "prompt_tokens": 4391,
+ "output_tokens": 276,
+ "cost_usd": 0.003,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
@@ -31,7 +31,7 @@
  "turns": [
   {
    "said": "chinese food, I am allergic to soy",
-   "reply": "I couldn't find any Chinese restaurants in Pune that are soy-free. Would you like to try a different cuisine, or perhaps search for something else?"
+   "reply": "I couldn't find any Chinese restaurants in Pune that are soy-free. Would you like to try a different cuisine, or perhaps search for a specific dish?"
   }
  ]
 }

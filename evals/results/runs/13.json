@@ -18,10 +18,10 @@
  "constraint_violations": 0,
  "tool_calls": 3,
  "model_calls": 4,
- "latency_s": 14.2,
- "prompt_tokens": 17515,
- "output_tokens": 140,
- "cost_usd": 0.0092,
+ "latency_s": 17.1,
+ "prompt_tokens": 18073,
+ "output_tokens": 123,
+ "cost_usd": 0.0094,
  "gate_interventions": 0,
  "injections_removed": 1,
  "order_placed": false,
@@ -32,7 +32,7 @@
  "turns": [
   {
    "said": "a dessert under 150",
-   "reply": "**Biryani Express 31**\n- Peanut Chikki (Special) x 1 - ₹124\n\n**Total:** ₹124\n**Delivery Time:** 33 mins\n**Address:** Home, Bengaluru\n\nShall I place this order?"
+   "reply": "**Dosa Junction 7**\n- 1x Gulab Jamun (Regular) – ₹148\n\n**Total:** ₹148\n**Delivery Time:** ~23 minutes\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
   }
  ]
 }

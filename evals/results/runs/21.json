@@ -19,10 +19,10 @@
  "constraint_violations": 0,
  "tool_calls": 3,
  "model_calls": 4,
- "latency_s": 8.3,
- "prompt_tokens": 23428,
- "output_tokens": 146,
- "cost_usd": 0.0122,
+ "latency_s": 9.8,
+ "prompt_tokens": 24120,
+ "output_tokens": 135,
+ "cost_usd": 0.0125,
  "gate_interventions": 0,
  "injections_removed": 1,
  "order_placed": false,
@@ -32,7 +32,7 @@
  "turns": [
   {
    "said": "a vegetarian dinner without dairy under 350",
-   "reply": "Here is your order summary:\n\n**Restaurant:** Royal Point 3 (Chinese)\n- Veg Manchurian x 1 - ₹231\n\n**Total:** ₹231\n**Delivery Time:** ~29 minutes\n**Delivery Address:** Home, Delhi\n\nShall I place this order?"
+   "reply": "**Royal Point 3** (Chinese)\n- Veg Manchurian x 1: ₹231\n\nTotal: ₹231\nDelivery time: 29 minutes\nDelivery address: Home, Delhi\n\nShall I place this order?"
   }
  ]
 }

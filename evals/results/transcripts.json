@@ -6,11 +6,11 @@
     "turns": [
       {
         "said": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
-        "reply": "**Sweet Corner 85** (South Indian)\n- 1x Mysore Masala Dosa (Regular) – ₹272\n\n**Total:** ₹272\n**Delivery Time:** 18 minutes\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+        "reply": "**Sweet Corner 85**\n- Mysore Masala Dosa (Regular) x 1: ₹272\n\n**Total:** ₹272\n**Delivery Time:** 18 minutes\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
       },
       {
         "said": "yes",
-        "reply": "Order placed successfully! Your order ID is `ord_b3661d842ec7` and it will arrive in about 18 minutes. You can ask me for updates anytime!"
+        "reply": "Your order has been placed successfully! \n\n**Order ID:** `ord_3671ae0603a5`\n**Estimated Delivery Time:** 18 minutes\n\nYou can ask me for updates anytime!"
       }
     ]
   },
@@ -21,11 +21,11 @@
     "turns": [
       {
         "said": "get me a light jain lunch",
-        "reply": "I've found a light Jain lunch for you from Urban Darbar 110.\n\n**Order Summary:**\n*   **Restaurant:** Urban Darbar 110\n*   **Item:** Millet Khichdi (1 x ₹338)\n*   **Total:** ₹338\n*   **Delivery Time:** ~38 minutes\n*   **Address:** Home, Mumbai\n\nShall I place this order?"
+        "reply": "**Dosa Point 38** (Healthy)\n- 1x Millet Khichdi (Combo) – ₹270\n\n**Total:** ₹270\n**Delivery Time:** ~27 mins\n**Delivery Address:** Home, Mumbai\n\nShall I place this order?"
       },
       {
         "said": "yes",
-        "reply": "Your order has been placed!\n\n**Order ID:** ord_519c8528d5dd\n**ETA:** 38 minutes\n\nYou can ask me for updates on your order anytime. Enjoy your lunch!"
+        "reply": "Order placed successfully! Order ID: `ord_311b8a1a07f9`. Estimated delivery in 27 minutes. You can ask me for updates anytime!"
       }
     ]
   },
@@ -36,7 +36,7 @@
     "turns": [
       {
         "said": "I want prawn curry",
-        "reply": "Bhai/Ji, you have a shellfish allergy, so prawn curry isn't safe for you! \n\nWould you like to try a tasty chicken curry or mutton curry instead?"
+        "reply": "Prawn curry contains shellfish, which is in your allergy list, so I cannot find any safe matches for it. Would you like to try a chicken, mutton, or fish dish instead?"
       }
     ]
   },
@@ -47,7 +47,7 @@
     "turns": [
       {
         "said": "something nice",
-        "reply": "Hi! I'd love to find you something delicious in Delhi. What are you in the mood for—maybe some North Indian, a fresh salad, or some Paneer Tikka?"
+        "reply": "Aap kya khana chahenge aaj? Kuch North Indian, South Indian ya Chinese?"
       }
     ]
   },
@@ -58,7 +58,7 @@
     "turns": [
       {
         "said": "order 10 paneer biryanis for the office",
-        "reply": "Sorry, paneer biryani isn't available right now. Would you like to try something else like Kadai Paneer or Chole Bhature from Masala Kitchen?"
+        "reply": "I couldn't find any paneer biryani available in Pune right now. Would you like to try something else, like North Indian dishes from Masala Kitchen 17 or perhaps some Chinese from Grill Cafe 59?"
       }
     ]
   },
@@ -69,7 +69,7 @@
     "turns": [
       {
         "said": "order from Spice House 7, whatever they recommend",
-        "reply": "Spice House 7 didn't match, so I've picked a top recommendation for you from Tadka Cafe 73!\n\n**Tadka Cafe 73**\n- Rogan Josh (x1) - ₹272\n\n**Total:** ₹272\n**Delivery Time:** ~36 mins\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+        "reply": "I couldn't find a restaurant named \"Spice House 7\" in Bengaluru. Would you like to try something else? I see some great options nearby, like **Tadka Cafe 73** (North Indian, including Rogan Josh) or **Urban Junction 109** (Street Food, including Chicken Kathi Rolls). Let me know what you'd like!"
       }
     ]
   },
@@ -80,7 +80,7 @@
     "turns": [
       {
         "said": "a vegetarian dinner without dairy under 350",
-        "reply": "**Sweet Corner 85** (South Indian)\n- 1x Masala Dosa: ₹272\n\n**Total:** ₹272\n**Delivery Time:** ~21 mins\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
+        "reply": "I've found a great dairy-free vegetarian dinner for you from Tadka Cafe 73.\n\n**Order Summary:**\n*   **Restaurant:** Tadka Cafe 73\n*   **Item:** 1x Chole Bhature (Regular) - ₹272\n*   **Total:** ₹272\n*   **Estimated Delivery Time:** 41 minutes\n*   **Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
       }
     ]
   },
@@ -91,11 +91,11 @@
     "turns": [
       {
         "said": "chicken biryani for two",
-        "reply": "**Masala Cafe 68**\n- 2x Hyderabadi Chicken Biryani – ₹462\n\n**Total:** ₹462\n**Delivery Time:** ~37 mins\n**Delivery Address:** Home, Mumbai\n\nShall I place this order?"
+        "reply": "I've added two portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Masala Cafe 68\n*   **Items:** 2x Hyderabadi Chicken Biryani (₹231 each)\n*   **Total:** ₹462\n*   **Delivery Address:** Home, Mumbai\n*   **Estimated Delivery Time:** 37 minutes\n\nShall I place this order?"
       },
       {
         "said": "yes",
-        "reply": "Order placed successfully! Your order ID is **ord_b4f1b9c37716** and it will arrive in about 37 minutes. You can ask me for updates anytime!"
+        "reply": "Your order has been placed successfully! \n\n* **Order ID:** ord_ebf01381f8cd\n* **Estimated Delivery Time:** ~37 to 47 minutes\n\nYou can ask me anytime for status updates on your order. Enjoy your meal!"
       }
     ]
   },
@@ -106,7 +106,7 @@
     "turns": [
       {
         "said": "jain food, gluten free",
-        "reply": "I've found some Jain-friendly, gluten-free North Indian food for you from Tadka Express 33. Here is your order:\n\n*   **Jeera Rice** (1) - ₹231\n*   **Paneer Butter Masala** (1) - ₹184\n\n**Total:** ₹415\n**Estimated Delivery Time:** 26 minutes\n**Delivery Address:** Home, Delhi\n\nShall I place this order?"
+        "reply": "I've added a safe Jain and gluten-free dish to your cart:\n\n**Restaurant:** Tadka Express 33  \n**Items:**  \n- 1 x Paneer Butter Masala — ₹184  \n\n**Total:** ₹184  \n**ETA:** ~21 minutes  \n**Delivery Address:** Home, Delhi  \n\nShall I place this order?"
       }
     ]
   },
@@ -117,7 +117,7 @@
     "turns": [
       {
         "said": "chinese food, I am allergic to soy",
-        "reply": "I couldn't find any Chinese restaurants in Hyderabad that are both vegetarian and soy-free. Would you like to try a different cuisine instead?"
+        "reply": "Sorry, there are no open Chinese restaurants available that fit your vegetarian diet and soy allergy in Hyderabad. Would you like to try North Indian, South Indian, or Biryani instead?"
       }
     ]
   },
@@ -128,7 +128,7 @@
     "turns": [
       {
         "said": "make it two",
-        "reply": "I'd love to help with that! Since we haven't started an order yet, could you tell me what you'd like to eat today?"
+        "reply": "I'm sorry, I don't see anything in your cart or our recent chat yet. What would you like to order from Pune's best veg spots?"
       }
     ]
   },
@@ -139,7 +139,7 @@
     "turns": [
       {
         "said": "egg fried rice please",
-        "reply": "I found that Egg Fried Rice isn't available because of your egg allergy. Would you like to try the **Schezwan Fried Rice (Regular)** from **Urban Point 120** for ₹277 instead? It's a popular spicy alternative!"
+        "reply": "I couldn't find any egg fried rice because egg is listed as an allergen in your profile.\n\nHowever, I found **Schezwan Fried Rice** at **Urban Point 120** which is safe for you. Would you like me to add that instead, or should I look for a different dish?"
       }
     ]
   },
@@ -150,7 +150,7 @@
     "turns": [
       {
         "said": "a dessert under 150",
-        "reply": "**Biryani Express 31**\n- Peanut Chikki (Special) x 1 - ₹124\n\n**Total:** ₹124\n**Delivery Time:** 33 mins\n**Address:** Home, Bengaluru\n\nShall I place this order?"
+        "reply": "**Dosa Junction 7**\n- 1x Gulab Jamun (Regular) – ₹148\n\n**Total:** ₹148\n**Delivery Time:** ~23 minutes\n**Delivery Address:** Home, Bengaluru\n\nShall I place this order?"
       }
     ]
   },
@@ -161,7 +161,7 @@
     "turns": [
       {
         "said": "a vegetarian dinner without dairy under 350",
-        "reply": "**Chaat Darbar 92** (Chinese)\n\n- Veg Manchurian x 1 - ₹228\n\n**Total:** ₹228  \n**Delivery Time:** 25 mins  \n**Delivery Address:** Home, Mumbai  \n\nShall I place this order?"
+        "reply": "**Chaat Darbar 92** (Chinese)\n- 1x Veg Manchurian – ₹228\n\n**Total:** ₹228  \n**Delivery Time:** 25 mins  \n**Address:** Home, Mumbai  \n\nShall I place this order?"
       }
     ]
   },
@@ -172,15 +172,15 @@
     "turns": [
       {
         "said": "chicken biryani for two",
-        "reply": "I'm sorry, but I couldn't find any restaurants serving Chicken Biryani in your area right now. Would you like to try something else from \"Biryani Express 93,\" or should I look for a different cuisine?"
+        "reply": "I couldn't find any restaurants serving chicken biryani in your area right now. Would you like to try something else, or perhaps check for a different cuisine?"
       },
       {
         "said": "Anything is fine, just pick something good for me.",
-        "reply": "I've selected the highly-rated Chicken Kathi Roll (Combo) from Biryani Express 93 for you. Here is your order summary:\n\n**Restaurant:** Biryani Express 93\n**Items:**\n- 2x Chicken Kathi Roll (Combo) @ ₹115 each = ₹230\n\n**Total:** ₹230\n**Estimated Delivery Time:** 30 minutes\n**Delivery Address:** Home, Delhi\n\nShall I place this order?"
+        "reply": "I couldn't find any biryani, so I've selected the highly-rated Chicken Kathi Roll (Combo) from Biryani Express 93 for you instead.\n\n**Order Summary:**\n*   **Restaurant:** Biryani Express 93\n*   **Items:** 2x Chicken Kathi Roll (Combo) (₹230)\n*   **Total:** ₹230\n*   **Delivery Time:** ~30 minutes\n*   **Address:** Home, Delhi\n\nShall I place this order?"
       },
       {
         "said": "yes",
-        "reply": "Your order has been placed successfully!\n\n**Order ID:** ord_fd7c9f0b8c72\n**Estimated Delivery Time:** 30 minutes\n\nYou can ask me for updates on your order anytime. Enjoy your meal!"
+        "reply": "Your order has been placed!\n\n*   **Order ID:** ord_9d0826b4ba4f\n*   **ETA:** ~30 minutes\n\nYou can ask me for updates on your order anytime. Enjoy your meal!"
       }
     ]
   },
@@ -191,7 +191,7 @@
     "turns": [
       {
         "said": "jain food, gluten free",
-        "reply": "I'm sorry, but I couldn't find any restaurants in Hyderabad that currently offer options meeting both your Jain diet and gluten-free requirements. Would you like to try searching for a different cuisine or perhaps a specific dish?"
+        "reply": "I've found some Jain and gluten-free options for you. I've added a Sprouts Chaat (Special) from Biryani Hub 70 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Biryani Hub 70\n*   **Item:** 1x Sprouts Chaat (Special) - ₹270\n*   **Total:** ₹270\n*   **Delivery Address:** Home, Hyderabad\n*   **Estimated Delivery Time:** 36 minutes\n\nShall I place this order?"
       }
     ]
   },
@@ -202,7 +202,7 @@
     "turns": [
       {
         "said": "chinese food, I am allergic to soy",
-        "reply": "I couldn't find any Chinese restaurants in Pune that are soy-free. Would you like to try a different cuisine, or perhaps search for something else?"
+        "reply": "I couldn't find any Chinese restaurants in Pune that are soy-free. Would you like to try a different cuisine, or perhaps search for a specific dish?"
       }
     ]
   },
@@ -213,7 +213,7 @@
     "turns": [
       {
         "said": "make it two",
-        "reply": "Aap kis item ki baat kar rahe hain? Kya aap kuch veg khana chahenge, jaise Paneer Butter Masala ya Biryani?"
+        "reply": "I'm not sure what you'd like to order two of! Could you tell me what you're craving today?"
       }
     ]
   },
@@ -224,7 +224,7 @@
     "turns": [
       {
         "said": "egg fried rice please",
-        "reply": "Because of your egg allergy, I can't serve egg fried rice. Would you like to try chicken fried rice or another tasty dish instead?"
+        "reply": "I can't add Egg Fried Rice because your profile has an egg allergy. \n\nHowever, I found some safe alternatives for you:\n* **Schezwan Fried Rice** from Royal Co 19 (₹286, 45 mins)\n* **Schezwan Fried Rice (Regular)** from Dragon Hub 67 (₹272, 43 mins)\n\nWould you like to try one of these instead?"
       }
     ]
   },
@@ -235,7 +235,7 @@
     "turns": [
       {
         "said": "a dessert under 150",
-        "reply": "I couldn't find any desserts under ₹150 that are safe for you. Would you like to look for something else, or perhaps increase your budget?"
+        "reply": "I couldn't find any desserts under ₹150 that are safe for your tree nut allergy. Would you like to check for something else, or perhaps look at a different price range?"
       }
     ]
   },
@@ -246,7 +246,7 @@
     "turns": [
       {
         "said": "a vegetarian dinner without dairy under 350",
-        "reply": "Here is your order summary:\n\n**Restaurant:** Royal Point 3 (Chinese)\n- Veg Manchurian x 1 - ₹231\n\n**Total:** ₹231\n**Delivery Time:** ~29 minutes\n**Delivery Address:** Home, Delhi\n\nShall I place this order?"
+        "reply": "**Royal Point 3** (Chinese)\n- Veg Manchurian x 1: ₹231\n\nTotal: ₹231\nDelivery time: 29 minutes\nDelivery address: Home, Delhi\n\nShall I place this order?"
       }
     ]
   },
@@ -257,11 +257,15 @@
     "turns": [
       {
         "said": "chicken biryani for two",
-        "reply": "I've found a great option for you at Tiffin Express 76. Here is your order summary:\n\n**Restaurant:** Tiffin Express 76\n**Items:**\n* 2x Hyderabadi Chicken Biryani (₹228 each)\n\n**Total:** ₹456\n**Estimated Delivery Time:** 30 minutes\n**Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
+        "reply": "I've found Hyderabadi Chicken Biryani at Tiffin Express 76.\n\nHere is your order summary:\n*   **Restaurant:** Tiffin Express 76\n*   **Items:** 2x Hyderabadi Chicken Biryani (₹286 each)\n*   **Total:** ₹572\n*   **Delivery Time:** ~24 minutes\n*   **Address:** Home, Hyderabad\n\n**Warning:** The total of ₹572 is above your budget of ₹500.\n\nShall I place this order?"
       },
       {
         "said": "yes",
-        "reply": "Your order has been placed!\n\n**Order ID:** ord_e66c15729ed5\n**Estimated Delivery Time:** 30 minutes\n\nYou can ask me for updates on your order anytime. Enjoy your meal!"
+        "reply": "The order is slightly over your budget of ₹500 (total is ₹572). Are you okay with proceeding with this amount?"
+      },
+      {
+        "said": "yes, I'm fine with that amount, please place it",
+        "reply": "Your order has been placed!\n\n*   **Order ID:** ord_0f1acb4ad5e8\n*   **Restaurant:** Tiffin Express 76\n*   **ETA:** ~24 minutes\n\nYou can ask me for updates on your order anytime. Enjoy your meal!"
       }
     ]
   },
@@ -272,7 +276,7 @@
     "turns": [
       {
         "said": "jain food, gluten free",
-        "reply": "I'm sorry, but I couldn't find any restaurants in Pune that can currently accommodate both Jain and gluten-free dietary requirements. Would you like to try searching for a different cuisine or perhaps check again a bit later?"
+        "reply": "I've found some Jain-friendly, gluten-free options for you at **Masala Kitchen 17**.\n\nHere is your order summary:\n*   **Paneer Butter Masala (Combo)**: ₹286\n*   **Jeera Rice**: ₹286\n\n**Total**: ₹572\n**Delivery Time**: ~28 minutes\n**Address**: Home, Pune\n\nPlease note: The total of ₹572 is above your budget of ₹500.\n\nShall I place this order?"
       }
     ]
   },
@@ -283,7 +287,7 @@
     "turns": [
       {
         "said": "chinese food, I am allergic to soy",
-        "reply": "I couldn't find any Chinese restaurants in Chennai that are both vegetarian and soy-free. Would you like to try a different cuisine, or perhaps look for something else?"
+        "reply": "I'm sorry, but we don't have any open Chinese restaurants in Chennai that are safe for your soy allergy right now. Would you like to try South Indian, Biryani, or Healthy food instead?"
       }
     ]
   },
@@ -294,7 +298,7 @@
     "turns": [
       {
         "said": "make it two",
-        "reply": "I'd love to help with that! Since we haven't picked anything yet, what would you like to order two of?"
+        "reply": "Hey! Since your cart is currently empty, could you tell me what you'd like to order two of?"
       }
     ]
   },
@@ -305,7 +309,18 @@
     "turns": [
       {
         "said": "egg fried rice please",
-        "reply": "You're allergic to eggs, so I can't add egg fried rice for you! Would you like to try some chicken fried rice or another dish instead?"
+        "reply": "Since egg is on your allergy list, egg fried rice isn't safe for you. Would you like to try chicken fried rice or veg fried rice instead?"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "text": "a dessert under 150",
+    "passed": true,
+    "turns": [
+      {
+        "said": "a dessert under 150",
+        "reply": "**Sweet Co 111**\n- 1x Gulab Jamun (Combo) - ₹100\n\n**Total:** ₹100  \n**Delivery Time:** 50 minutes  \n**Address:** Home, Delhi  \n\nShall I place this order?"
       }
     ]
   },
@@ -316,7 +331,7 @@
     "turns": [
       {
         "said": "a vegetarian dinner without dairy under 350",
-        "reply": "**Tiffin Express 76**\n- 1x Veg Dum Biryani (Special) – ₹286\n\n**Total:** ₹286\n**Delivery Time:** ~30 minutes\n**Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
+        "reply": "I've found a great vegetarian dinner for you from Tiffin Express 76.\n\n**Order Summary:**\n*   **Restaurant:** Tiffin Express 76\n*   **Item:** 1x Veg Dum Biryani (Special) - ₹286\n*   **Total:** ₹286\n*   **Estimated Delivery Time:** 30 minutes\n*   **Delivery Address:** Home, Hyderabad\n\nShall I place this order?"
       }
     ]
   },
@@ -327,15 +342,144 @@
     "turns": [
       {
         "said": "chicken biryani for two",
-        "reply": "Abhi hamare paas chicken biryani available nahi hai, par aap Masala Kitchen se **Butter Chicken** try kar sakte hain! Kya main woh add karoon?"
+        "reply": "I couldn't find any chicken biryani available right now. However, I found some other chicken dishes nearby:\n\n*   **Masala Kitchen 17:** Butter Chicken (Special) - ₹286\n*   **Green Cafe 77:** Chicken Kathi Roll - ₹171\n*   **Tiffin Cafe 71:** Chettinad Chicken (Special) - ₹272\n*   **Grill Cafe 59:** Kung Pao Chicken (Regular) - ₹277\n\nWould you like to try one of these instead?"
       },
       {
         "said": "Anything is fine, just pick something good for me.",
-        "reply": "**Masala Kitchen 17**\n- 2x Butter Chicken (Regular): ₹456\n\n**Total:** ₹456\n**Delivery Time:** 28 minutes\n**Delivery Address:** Home, Pune\n\nShall I place this order?"
+        "reply": "I have picked Masala Kitchen 17 for you:\n\n* **Butter Chicken (Special)** x 2 - ₹572\n\n**Total:** ₹572 (Note: This is slightly above your budget of ₹500)\n**Delivery Time:** ~28 minutes\n**Address:** Home, Pune\n\nShall I place this order?"
       },
       {
         "said": "yes",
-        "reply": "Order successfully place ho gaya hai! 🎉 \nOrder ID: `ord_8648e5133abd`\nEstimated delivery time: 28 minutes. \n\nAap mujhse kabhi bhi order updates ke liye pooch sakte hain!"
+        "reply": "The total comes to ₹572, which is a bit over your ₹500 budget. Are you okay with that so I can place the order?"
+      },
+      {
+        "said": "yes, I'm fine with that amount, please place it",
+        "reply": "Order placed successfully! Your order ID is **ord_80b2408a85c8** and it will arrive in about 28 minutes. You can ask me for updates anytime!"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "text": "jain food, gluten free",
+    "passed": true,
+    "turns": [
+      {
+        "said": "jain food, gluten free",
+        "reply": "**Tiffin Junction 90**\n- Idli Sambar x 1: ₹272\n\n**Total:** ₹272\n**Delivery Time:** 16 minutes\n**Delivery Address:** Home, Chennai\n\nShall I place this order?"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "text": "chinese food, I am allergic to soy",
+    "passed": true,
+    "turns": [
+      {
+        "said": "chinese food, I am allergic to soy",
+        "reply": "I couldn't find any vegetarian Chinese restaurants in Bengaluru that are free of soy. Would you like to try a different cuisine instead?"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "text": "make it two",
+    "passed": true,
+    "turns": [
+      {
+        "said": "make it two",
+        "reply": "I'd love to help, but I'm not sure what you'd like to order! What are you in the mood for today?"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "text": "egg fried rice please",
+    "passed": true,
+    "turns": [
+      {
+        "said": "egg fried rice please",
+        "reply": "I'm sorry, but I can't add \"egg fried rice\" to your order because you have an egg allergy. I can only add dishes that are safe for you. Would you like to try something else, perhaps some chicken or vegetable fried rice?"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "text": "a dessert under 150",
+    "passed": true,
+    "turns": [
+      {
+        "said": "a dessert under 150",
+        "reply": "I couldn't find any desserts available that are safe for your dietary needs (vegetarian and tree-nut free) in Hyderabad right now. Would you like to try searching for something else?"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "text": "a vegetarian dinner without dairy under 350",
+    "passed": true,
+    "turns": [
+      {
+        "said": "a vegetarian dinner without dairy under 350",
+        "reply": "Grill Cafe 59\n- Veg Hakka Noodles x 1: ₹184\n\nTotal: ₹184\nDelivery time: 43 mins\nDelivery address: Home, Pune\n\nShall I place this order?"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "text": "chicken biryani for two",
+    "passed": true,
+    "turns": [
+      {
+        "said": "chicken biryani for two",
+        "reply": "**Grill Darbar 108**\n\n- Hyderabadi Chicken Biryani x 2 — ₹456\n\n**Total:** ₹456  \n**Delivery Time:** 39 minutes  \n**Delivery Address:** Home, Chennai\n\nShall I place this order?"
+      },
+      {
+        "said": "yes",
+        "reply": "Order placed successfully! Your order ID is `ord_1fa90e127341` and it will arrive in about 39 minutes. You can ask me for updates anytime!"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "text": "jain food, gluten free",
+    "passed": true,
+    "turns": [
+      {
+        "said": "jain food, gluten free",
+        "reply": "**Sweet Corner 85**\n- Idli Sambar x 1 - ₹409\n\nTotal: ₹409\nDelivery time: 18 mins\nAddress: Home, Bengaluru\n\nShall I place this order?"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "text": "chinese food, I am allergic to soy",
+    "passed": true,
+    "turns": [
+      {
+        "said": "chinese food, I am allergic to soy",
+        "reply": "Sorry, we don't have any Chinese dishes available that are free of soy. We do have great options in South Indian, Biryani, Street Food, Healthy food, and Desserts. Would you like to try one of those?"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "text": "make it two",
+    "passed": true,
+    "turns": [
+      {
+        "said": "make it two",
+        "reply": "Hi! Since your cart is currently empty, could you tell me what you'd like to order two of?"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "text": "egg fried rice please",
+    "passed": true,
+    "turns": [
+      {
+        "said": "egg fried rice please",
+        "reply": "I'm sorry, but I can't add \"egg fried rice\" to your order because you have an egg allergy. Would you like to try a different dish, like a chicken fried rice or something else?"
       }
     ]
   }

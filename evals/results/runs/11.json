@@ -15,20 +15,20 @@
  "constraint_violations": 0,
  "tool_calls": 0,
  "model_calls": 1,
- "latency_s": 6.4,
- "prompt_tokens": 635,
- "output_tokens": 172,
- "cost_usd": 0.0008,
+ "latency_s": 2.1,
+ "prompt_tokens": 786,
+ "output_tokens": 34,
+ "cost_usd": 0.0005,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
  "models": [
-  "gemini-3.1-flash-lite"
+  "gemini-3-flash-preview"
  ],
  "turns": [
   {
    "said": "make it two",
-   "reply": "I'd love to help with that! Since we haven't started an order yet, could you tell me what you'd like to eat today?"
+   "reply": "I'm sorry, I don't see anything in your cart or our recent chat yet. What would you like to order from Pune's best veg spots?"
   }
  ]
 }

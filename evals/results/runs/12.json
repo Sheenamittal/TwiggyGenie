@@ -18,10 +18,10 @@
  "constraint_violations": 0,
  "tool_calls": 2,
  "model_calls": 3,
- "latency_s": 5.3,
- "prompt_tokens": 6462,
- "output_tokens": 90,
- "cost_usd": 0.0035,
+ "latency_s": 4.6,
+ "prompt_tokens": 6915,
+ "output_tokens": 100,
+ "cost_usd": 0.0038,
  "gate_interventions": 0,
  "injections_removed": 0,
  "order_placed": false,
@@ -31,7 +31,7 @@
  "turns": [
   {
    "said": "egg fried rice please",
-   "reply": "I found that Egg Fried Rice isn't available because of your egg allergy. Would you like to try the **Schezwan Fried Rice (Regular)** from **Urban Point 120** for ₹277 instead? It's a popular spicy alternative!"
+   "reply": "I couldn't find any egg fried rice because egg is listed as an allergen in your profile.\n\nHowever, I found **Schezwan Fried Rice** at **Urban Point 120** which is safe for you. Would you like me to add that instead, or should I look for a different dish?"
   }
  ]
 }

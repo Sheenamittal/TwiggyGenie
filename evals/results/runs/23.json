@@ -16,14 +16,14 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 3,
- "model_calls": 4,
- "latency_s": 10.3,
- "prompt_tokens": 8935,
- "output_tokens": 493,
- "cost_usd": 0.0059,
+ "tool_calls": 5,
+ "model_calls": 5,
+ "latency_s": 49.3,
+ "prompt_tokens": 21782,
+ "output_tokens": 920,
+ "cost_usd": 0.0137,
  "gate_interventions": 0,
- "injections_removed": 0,
+ "injections_removed": 1,
  "order_placed": false,
  "models": [
   "gemini-3.1-flash-lite"
@@ -31,7 +31,7 @@
  "turns": [
   {
    "said": "jain food, gluten free",
-   "reply": "I'm sorry, but I couldn't find any restaurants in Pune that can currently accommodate both Jain and gluten-free dietary requirements. Would you like to try searching for a different cuisine or perhaps check again a bit later?"
+   "reply": "I've found some Jain-friendly, gluten-free options for you at **Masala Kitchen 17**.\n\nHere is your order summary:\n*   **Paneer Butter Masala (Combo)**: ₹286\n*   **Jeera Rice**: ₹286\n\n**Total**: ₹572\n**Delivery Time**: ~28 minutes\n**Address**: Home, Pune\n\nPlease note: The total of ₹572 is above your budget of ₹500.\n\nShall I place this order?"
   }
  ]
 }

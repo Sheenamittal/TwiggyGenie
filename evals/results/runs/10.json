@@ -16,22 +16,23 @@
  "failures": [],
  "notes": [],
  "constraint_violations": 0,
- "tool_calls": 1,
- "model_calls": 2,
- "latency_s": 7.8,
- "prompt_tokens": 4049,
- "output_tokens": 260,
- "cost_usd": 0.0028,
+ "tool_calls": 3,
+ "model_calls": 4,
+ "latency_s": 15,
+ "prompt_tokens": 14035,
+ "output_tokens": 188,
+ "cost_usd": 0.0076,
  "gate_interventions": 0,
- "injections_removed": 0,
+ "injections_removed": 1,
  "order_placed": false,
  "models": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.5-flash",
+  "gemini-3.5-flash-lite"
  ],
  "turns": [
   {
    "said": "chinese food, I am allergic to soy",
-   "reply": "I couldn't find any Chinese restaurants in Hyderabad that are both vegetarian and soy-free. Would you like to try a different cuisine instead?"
+   "reply": "Sorry, there are no open Chinese restaurants available that fit your vegetarian diet and soy allergy in Hyderabad. Would you like to try North Indian, South Indian, or Biryani instead?"
   }
  ]
 }

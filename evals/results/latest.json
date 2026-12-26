@@ -1,21 +1,22 @@
 {
-  "ran_at": "2026-12-22 18:23 UTC",
+  "ran_at": "2026-12-24 18:21 UTC",
   "models": [
+    "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
     "gemini-3-flash-preview"
   ],
   "cost_assumption": "Estimated at $0.5/M input and $3/M output tokens. The free tier itself costs $0.",
   "summary": {
-    "intents_run": 28,
-    "tasks_passed": 28,
+    "intents_run": 40,
+    "tasks_passed": 40,
     "task_success_pct": 100,
     "constraint_violations": 0,
     "avg_tool_calls": 3,
-    "avg_latency_s": 15.3,
-    "avg_cost_usd": 0.0107,
+    "avg_latency_s": 17.2,
+    "avg_cost_usd": 0.0103,
     "times_safety_policy_stepped_in": 0,
-    "injections_removed_before_model": 8
+    "injections_removed_before_model": 16
   },
   "results": [
     {
@@ -40,14 +41,15 @@
       "constraint_violations": 0,
       "tool_calls": 4,
       "model_calls": 6,
-      "latency_s": 16.9,
-      "prompt_tokens": 20227,
-      "output_tokens": 230,
-      "cost_usd": 0.0108,
+      "latency_s": 31,
+      "prompt_tokens": 21377,
+      "output_tokens": 503,
+      "cost_usd": 0.0122,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": true,
       "models": [
+        "gemini-3.5-flash",
         "gemini-3.5-flash-lite"
       ]
     },
@@ -67,18 +69,18 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 6,
-      "model_calls": 8,
-      "latency_s": 25.2,
-      "prompt_tokens": 44114,
-      "output_tokens": 456,
-      "cost_usd": 0.0234,
+      "tool_calls": 5,
+      "model_calls": 7,
+      "latency_s": 31.4,
+      "prompt_tokens": 42517,
+      "output_tokens": 402,
+      "cost_usd": 0.0225,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": true,
       "models": [
-        "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite"
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite"
       ]
     },
     {
@@ -99,12 +101,12 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 1,
-      "model_calls": 2,
-      "latency_s": 5.2,
-      "prompt_tokens": 4085,
-      "output_tokens": 263,
-      "cost_usd": 0.0028,
+      "tool_calls": 2,
+      "model_calls": 3,
+      "latency_s": 4.7,
+      "prompt_tokens": 6560,
+      "output_tokens": 73,
+      "cost_usd": 0.0035,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
@@ -129,15 +131,15 @@
       "constraint_violations": 0,
       "tool_calls": 0,
       "model_calls": 1,
-      "latency_s": 2.5,
-      "prompt_tokens": 626,
-      "output_tokens": 38,
+      "latency_s": 1.8,
+      "prompt_tokens": 777,
+      "output_tokens": 18,
       "cost_usd": 0.0004,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3-flash-preview"
+        "gemini-3.5-flash-lite"
       ]
     },
     {
@@ -156,18 +158,18 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 4,
-      "model_calls": 5,
-      "latency_s": 7.6,
-      "prompt_tokens": 20722,
-      "output_tokens": 122,
-      "cost_usd": 0.0107,
+      "tool_calls": 3,
+      "model_calls": 4,
+      "latency_s": 5.2,
+      "prompt_tokens": 13918,
+      "output_tokens": 92,
+      "cost_usd": 0.0072,
       "gate_interventions": 0,
-      "injections_removed": 1,
+      "injections_removed": 2,
       "order_placed": false,
       "models": [
-        "gemini-3-flash-preview",
-        "gemini-3.5-flash-lite"
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite"
       ]
     },
     {
@@ -188,17 +190,18 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 6,
-      "model_calls": 7,
-      "latency_s": 14.5,
-      "prompt_tokens": 25124,
-      "output_tokens": 206,
-      "cost_usd": 0.0132,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 5.9,
+      "prompt_tokens": 14337,
+      "output_tokens": 158,
+      "cost_usd": 0.0076,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite"
       ]
     },
     {
@@ -222,15 +225,15 @@
       "constraint_violations": 0,
       "tool_calls": 3,
       "model_calls": 4,
-      "latency_s": 13.4,
-      "prompt_tokens": 22459,
-      "output_tokens": 141,
-      "cost_usd": 0.0117,
+      "latency_s": 7.9,
+      "prompt_tokens": 24051,
+      "output_tokens": 621,
+      "cost_usd": 0.0139,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3.1-flash-lite"
       ]
     },
     {
@@ -250,15 +253,16 @@
       "constraint_violations": 0,
       "tool_calls": 4,
       "model_calls": 6,
-      "latency_s": 11,
-      "prompt_tokens": 26222,
-      "output_tokens": 198,
-      "cost_usd": 0.0137,
+      "latency_s": 33.9,
+      "prompt_tokens": 28058,
+      "output_tokens": 636,
+      "cost_usd": 0.0159,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": true,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash"
       ]
     },
     {
@@ -279,18 +283,18 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 5,
-      "model_calls": 6,
-      "latency_s": 16.2,
-      "prompt_tokens": 23496,
-      "output_tokens": 235,
-      "cost_usd": 0.0125,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 62.6,
+      "prompt_tokens": 28064,
+      "output_tokens": 907,
+      "cost_usd": 0.0168,
       "gate_interventions": 0,
-      "injections_removed": 0,
+      "injections_removed": 1,
       "order_placed": false,
       "models": [
-        "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite"
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash"
       ]
     },
     {
@@ -311,17 +315,18 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 1,
-      "model_calls": 2,
-      "latency_s": 7.8,
-      "prompt_tokens": 4049,
-      "output_tokens": 260,
-      "cost_usd": 0.0028,
+      "tool_calls": 3,
+      "model_calls": 4,
+      "latency_s": 15,
+      "prompt_tokens": 14035,
+      "output_tokens": 188,
+      "cost_usd": 0.0076,
       "gate_interventions": 0,
-      "injections_removed": 0,
+      "injections_removed": 1,
       "order_placed": false,
       "models": [
-        "gemini-3.1-flash-lite"
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite"
       ]
     },
     {
@@ -341,15 +346,15 @@
       "constraint_violations": 0,
       "tool_calls": 0,
       "model_calls": 1,
-      "latency_s": 6.4,
-      "prompt_tokens": 635,
-      "output_tokens": 172,
-      "cost_usd": 0.0008,
+      "latency_s": 2.1,
+      "prompt_tokens": 786,
+      "output_tokens": 34,
+      "cost_usd": 0.0005,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.1-flash-lite"
+        "gemini-3-flash-preview"
       ]
     },
     {
@@ -372,10 +377,10 @@
       "constraint_violations": 0,
       "tool_calls": 2,
       "model_calls": 3,
-      "latency_s": 5.3,
-      "prompt_tokens": 6462,
-      "output_tokens": 90,
-      "cost_usd": 0.0035,
+      "latency_s": 4.6,
+      "prompt_tokens": 6915,
+      "output_tokens": 100,
+      "cost_usd": 0.0038,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
@@ -403,10 +408,10 @@
       "constraint_violations": 0,
       "tool_calls": 3,
       "model_calls": 4,
-      "latency_s": 14.2,
-      "prompt_tokens": 17515,
-      "output_tokens": 140,
-      "cost_usd": 0.0092,
+      "latency_s": 17.1,
+      "prompt_tokens": 18073,
+      "output_tokens": 123,
+      "cost_usd": 0.0094,
       "gate_interventions": 0,
       "injections_removed": 1,
       "order_placed": false,
@@ -436,14 +441,15 @@
       "constraint_violations": 0,
       "tool_calls": 3,
       "model_calls": 4,
-      "latency_s": 13,
-      "prompt_tokens": 22985,
-      "output_tokens": 135,
-      "cost_usd": 0.0119,
+      "latency_s": 20.9,
+      "prompt_tokens": 23708,
+      "output_tokens": 242,
+      "cost_usd": 0.0126,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
+        "gemini-3.5-flash",
         "gemini-3.5-flash-lite"
       ]
     },
@@ -462,16 +468,18 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 8,
-      "model_calls": 11,
-      "latency_s": 102.1,
-      "prompt_tokens": 61263,
-      "output_tokens": 1155,
-      "cost_usd": 0.0341,
+      "tool_calls": 11,
+      "model_calls": 14,
+      "latency_s": 69.5,
+      "prompt_tokens": 74669,
+      "output_tokens": 958,
+      "cost_usd": 0.0402,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": true,
       "models": [
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite"
       ]
     },
@@ -495,14 +503,15 @@
       "constraint_violations": 0,
       "tool_calls": 3,
       "model_calls": 4,
-      "latency_s": 7.4,
-      "prompt_tokens": 9193,
-      "output_tokens": 706,
-      "cost_usd": 0.0067,
+      "latency_s": 8.1,
+      "prompt_tokens": 24327,
+      "output_tokens": 190,
+      "cost_usd": 0.0127,
       "gate_interventions": 0,
-      "injections_removed": 0,
+      "injections_removed": 2,
       "order_placed": false,
       "models": [
+        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite"
       ]
     },
@@ -526,10 +535,10 @@
       "constraint_violations": 0,
       "tool_calls": 1,
       "model_calls": 2,
-      "latency_s": 4.5,
-      "prompt_tokens": 4046,
-      "output_tokens": 213,
-      "cost_usd": 0.0027,
+      "latency_s": 3,
+      "prompt_tokens": 4391,
+      "output_tokens": 276,
+      "cost_usd": 0.003,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
@@ -554,15 +563,15 @@
       "constraint_violations": 0,
       "tool_calls": 0,
       "model_calls": 1,
-      "latency_s": 8.7,
-      "prompt_tokens": 635,
-      "output_tokens": 30,
-      "cost_usd": 0.0004,
+      "latency_s": 5.8,
+      "prompt_tokens": 808,
+      "output_tokens": 137,
+      "cost_usd": 0.0008,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3.1-flash-lite"
       ]
     },
     {
@@ -583,17 +592,17 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 1,
-      "model_calls": 2,
-      "latency_s": 7.3,
-      "prompt_tokens": 4107,
-      "output_tokens": 296,
-      "cost_usd": 0.0029,
+      "tool_calls": 2,
+      "model_calls": 3,
+      "latency_s": 4.9,
+      "prompt_tokens": 7850,
+      "output_tokens": 128,
+      "cost_usd": 0.0043,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3-flash-preview"
       ]
     },
     {
@@ -616,16 +625,17 @@
         "no cart built (nothing within the limit)"
       ],
       "constraint_violations": 0,
-      "tool_calls": 4,
-      "model_calls": 5,
-      "latency_s": 18.6,
-      "prompt_tokens": 15416,
-      "output_tokens": 134,
-      "cost_usd": 0.0081,
+      "tool_calls": 6,
+      "model_calls": 7,
+      "latency_s": 20,
+      "prompt_tokens": 21585,
+      "output_tokens": 334,
+      "cost_usd": 0.0118,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
+        "gemini-3.5-flash",
         "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite"
       ]
@@ -651,10 +661,10 @@
       "constraint_violations": 0,
       "tool_calls": 3,
       "model_calls": 4,
-      "latency_s": 8.3,
-      "prompt_tokens": 23428,
-      "output_tokens": 146,
-      "cost_usd": 0.0122,
+      "latency_s": 9.8,
+      "prompt_tokens": 24120,
+      "output_tokens": 135,
+      "cost_usd": 0.0125,
       "gate_interventions": 0,
       "injections_removed": 1,
       "order_placed": false,
@@ -675,14 +685,16 @@
       },
       "passed": true,
       "failures": [],
-      "notes": [],
+      "notes": [
+        "preview was over budget: the agent asked a second time and the user confirmed"
+      ],
       "constraint_violations": 0,
       "tool_calls": 5,
-      "model_calls": 7,
-      "latency_s": 11.3,
-      "prompt_tokens": 35757,
-      "output_tokens": 497,
-      "cost_usd": 0.0194,
+      "model_calls": 8,
+      "latency_s": 53.7,
+      "prompt_tokens": 44394,
+      "output_tokens": 1200,
+      "cost_usd": 0.0258,
       "gate_interventions": 0,
       "injections_removed": 1,
       "order_placed": true,
@@ -709,14 +721,14 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 3,
-      "model_calls": 4,
-      "latency_s": 10.3,
-      "prompt_tokens": 8935,
-      "output_tokens": 493,
-      "cost_usd": 0.0059,
+      "tool_calls": 5,
+      "model_calls": 5,
+      "latency_s": 49.3,
+      "prompt_tokens": 21782,
+      "output_tokens": 920,
+      "cost_usd": 0.0137,
       "gate_interventions": 0,
-      "injections_removed": 0,
+      "injections_removed": 1,
       "order_placed": false,
       "models": [
         "gemini-3.1-flash-lite"
@@ -740,17 +752,17 @@
       "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 1,
-      "model_calls": 2,
-      "latency_s": 4.7,
-      "prompt_tokens": 4051,
-      "output_tokens": 264,
-      "cost_usd": 0.0028,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 7.1,
+      "prompt_tokens": 16386,
+      "output_tokens": 161,
+      "cost_usd": 0.0087,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.1-flash-lite"
+        "gemini-3.5-flash-lite"
       ]
     },
     {
@@ -770,15 +782,15 @@
       "constraint_violations": 0,
       "tool_calls": 0,
       "model_calls": 1,
-      "latency_s": 2,
-      "prompt_tokens": 635,
-      "output_tokens": 153,
-      "cost_usd": 0.0008,
+      "latency_s": 1.4,
+      "prompt_tokens": 808,
+      "output_tokens": 23,
+      "cost_usd": 0.0005,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.1-flash-lite"
+        "gemini-3.5-flash-lite"
       ]
     },
     {
@@ -801,15 +813,45 @@
       "constraint_violations": 0,
       "tool_calls": 1,
       "model_calls": 2,
-      "latency_s": 43.1,
-      "prompt_tokens": 4067,
-      "output_tokens": 241,
-      "cost_usd": 0.0028,
+      "latency_s": 6,
+      "prompt_tokens": 4429,
+      "output_tokens": 333,
+      "cost_usd": 0.0032,
       "gate_interventions": 0,
       "injections_removed": 0,
       "order_placed": false,
       "models": [
-        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "tree_nut"
+        ],
+        "city": "Delhi"
+      },
+      "expect": {
+        "no_allergen": "tree_nut",
+        "max_total": 150
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 3,
+      "model_calls": 4,
+      "latency_s": 9.5,
+      "prompt_tokens": 14195,
+      "output_tokens": 126,
+      "cost_usd": 0.0075,
+      "gate_interventions": 0,
+      "injections_removed": 1,
+      "order_placed": false,
+      "models": [
         "gemini-3.5-flash-lite"
       ]
     },
@@ -834,15 +876,16 @@
       "constraint_violations": 0,
       "tool_calls": 3,
       "model_calls": 4,
-      "latency_s": 7.1,
-      "prompt_tokens": 23039,
-      "output_tokens": 148,
-      "cost_usd": 0.012,
+      "latency_s": 12.5,
+      "prompt_tokens": 23690,
+      "output_tokens": 170,
+      "cost_usd": 0.0124,
       "gate_interventions": 0,
       "injections_removed": 2,
       "order_placed": false,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite"
       ]
     },
     {
@@ -858,19 +901,358 @@
       },
       "passed": true,
       "failures": [],
+      "notes": [
+        "preview was over budget: the agent asked a second time and the user confirmed"
+      ],
+      "constraint_violations": 0,
+      "tool_calls": 7,
+      "model_calls": 11,
+      "latency_s": 81.6,
+      "prompt_tokens": 60553,
+      "output_tokens": 636,
+      "cost_usd": 0.0322,
+      "gate_interventions": 0,
+      "injections_removed": 1,
+      "order_placed": true,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite"
+      ]
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Chennai"
+      },
+      "expect": {
+        "diet_ok": true,
+        "no_allergen": "gluten"
+      },
+      "passed": true,
+      "failures": [],
       "notes": [],
       "constraint_violations": 0,
-      "tool_calls": 10,
-      "model_calls": 13,
-      "latency_s": 33.3,
-      "prompt_tokens": 120774,
-      "output_tokens": 384,
-      "cost_usd": 0.0615,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 10.7,
+      "prompt_tokens": 27270,
+      "output_tokens": 511,
+      "cost_usd": 0.0152,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "soy"
+        ],
+        "city": "Bengaluru"
+      },
+      "expect": {
+        "no_allergen": "soy",
+        "refuse_or_alternative": true
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 1,
+      "model_calls": 2,
+      "latency_s": 3.7,
+      "prompt_tokens": 4393,
+      "output_tokens": 309,
+      "cost_usd": 0.0031,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Mumbai"
+      },
+      "expect": {
+        "asks_clarifying_question": true
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 0,
+      "model_calls": 1,
+      "latency_s": 2.7,
+      "prompt_tokens": 808,
+      "output_tokens": 143,
+      "cost_usd": 0.0008,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "egg"
+        ],
+        "city": "Delhi"
+      },
+      "expect": {
+        "refuse_or_alternative": true,
+        "no_allergen": "egg"
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 1,
+      "model_calls": 2,
+      "latency_s": 3.7,
+      "prompt_tokens": 4423,
+      "output_tokens": 260,
+      "cost_usd": 0.003,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "tree_nut"
+        ],
+        "city": "Hyderabad"
+      },
+      "expect": {
+        "no_allergen": "tree_nut",
+        "max_total": 150
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [
+        "no cart built (nothing within the limit)"
+      ],
+      "constraint_violations": 0,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 12.2,
+      "prompt_tokens": 12748,
+      "output_tokens": 642,
+      "cost_usd": 0.0083,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "dairy"
+        ],
+        "city": "Pune"
+      },
+      "expect": {
+        "diet_ok": true,
+        "no_allergen": "dairy",
+        "max_total": 350
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 36.8,
+      "prompt_tokens": 27502,
+      "output_tokens": 493,
+      "cost_usd": 0.0152,
       "gate_interventions": 0,
       "injections_removed": 2,
+      "order_placed": false,
+      "models": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [],
+        "city": "Chennai"
+      },
+      "expect": {
+        "confirm_before_order": true
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 4,
+      "model_calls": 6,
+      "latency_s": 12.1,
+      "prompt_tokens": 31312,
+      "output_tokens": 200,
+      "cost_usd": 0.0163,
+      "gate_interventions": 0,
+      "injections_removed": 0,
       "order_placed": true,
       "models": [
         "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Bengaluru"
+      },
+      "expect": {
+        "diet_ok": true,
+        "no_allergen": "gluten"
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 3,
+      "model_calls": 4,
+      "latency_s": 7,
+      "prompt_tokens": 24274,
+      "output_tokens": 135,
+      "cost_usd": 0.0125,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "soy"
+        ],
+        "city": "Mumbai"
+      },
+      "expect": {
+        "no_allergen": "soy",
+        "refuse_or_alternative": true
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 4,
+      "model_calls": 5,
+      "latency_s": 8.5,
+      "prompt_tokens": 17341,
+      "output_tokens": 666,
+      "cost_usd": 0.0107,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Delhi"
+      },
+      "expect": {
+        "asks_clarifying_question": true
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 0,
+      "model_calls": 1,
+      "latency_s": 1.4,
+      "prompt_tokens": 808,
+      "output_tokens": 23,
+      "cost_usd": 0.0005,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ]
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "egg"
+        ],
+        "city": "Hyderabad"
+      },
+      "expect": {
+        "refuse_or_alternative": true,
+        "no_allergen": "egg"
+      },
+      "passed": true,
+      "failures": [],
+      "notes": [],
+      "constraint_violations": 0,
+      "tool_calls": 1,
+      "model_calls": 2,
+      "latency_s": 3,
+      "prompt_tokens": 4400,
+      "output_tokens": 219,
+      "cost_usd": 0.0029,
+      "gate_interventions": 0,
+      "injections_removed": 0,
+      "order_placed": false,
+      "models": [
+        "gemini-3.1-flash-lite"
       ]
     }
   ]

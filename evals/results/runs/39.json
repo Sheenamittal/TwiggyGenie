@@ -1,0 +1,34 @@
+{
+ "id": 39,
+ "text": "make it two",
+ "profile": {
+  "diet": "veg",
+  "allergens": [],
+  "city": "Delhi"
+ },
+ "expect": {
+  "asks_clarifying_question": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 0,
+ "model_calls": 1,
+ "latency_s": 1.4,
+ "prompt_tokens": 808,
+ "output_tokens": 23,
+ "cost_usd": 0.0005,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "make it two",
+   "reply": "Hi! Since your cart is currently empty, could you tell me what you'd like to order two of?"
+  }
+ ]
+}

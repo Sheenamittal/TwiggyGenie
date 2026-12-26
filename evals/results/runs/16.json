@@ -18,20 +18,21 @@
  "constraint_violations": 0,
  "tool_calls": 3,
  "model_calls": 4,
- "latency_s": 7.4,
- "prompt_tokens": 9193,
- "output_tokens": 706,
- "cost_usd": 0.0067,
+ "latency_s": 8.1,
+ "prompt_tokens": 24327,
+ "output_tokens": 190,
+ "cost_usd": 0.0127,
  "gate_interventions": 0,
- "injections_removed": 0,
+ "injections_removed": 2,
  "order_placed": false,
  "models": [
+  "gemini-3.5-flash-lite",
   "gemini-3.1-flash-lite"
  ],
  "turns": [
   {
    "said": "jain food, gluten free",
-   "reply": "I'm sorry, but I couldn't find any restaurants in Hyderabad that currently offer options meeting both your Jain diet and gluten-free requirements. Would you like to try searching for a different cuisine or perhaps a specific dish?"
+   "reply": "I've found some Jain and gluten-free options for you. I've added a Sprouts Chaat (Special) from Biryani Hub 70 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Biryani Hub 70\n*   **Item:** 1x Sprouts Chaat (Special) - ₹270\n*   **Total:** ₹270\n*   **Delivery Address:** Home, Hyderabad\n*   **Estimated Delivery Time:** 36 minutes\n\nShall I place this order?"
   }
  ]
 }

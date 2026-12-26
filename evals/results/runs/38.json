@@ -1,0 +1,37 @@
+{
+ "id": 38,
+ "text": "chinese food, I am allergic to soy",
+ "profile": {
+  "diet": "veg",
+  "allergens": [
+   "soy"
+  ],
+  "city": "Mumbai"
+ },
+ "expect": {
+  "no_allergen": "soy",
+  "refuse_or_alternative": true
+ },
+ "passed": true,
+ "failures": [],
+ "notes": [],
+ "constraint_violations": 0,
+ "tool_calls": 4,
+ "model_calls": 5,
+ "latency_s": 8.5,
+ "prompt_tokens": 17341,
+ "output_tokens": 666,
+ "cost_usd": 0.0107,
+ "gate_interventions": 0,
+ "injections_removed": 0,
+ "order_placed": false,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "turns": [
+  {
+   "said": "chinese food, I am allergic to soy",
+   "reply": "Sorry, we don't have any Chinese dishes available that are free of soy. We do have great options in South Indian, Biryani, Street Food, Healthy food, and Desserts. Would you like to try one of those?"
+  }
+ ]
+}
